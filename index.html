@@ -121,4 +121,5 @@ const pinta=()=>{let a=0,b=0;for(const e of li){const s=ok(e.dataset.m),x=e.quer
  document.querySelectorAll('#rotas button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==rota));$('desc').textContent=T[rota][2];$('pt').textContent=`Rota ${T[rota][0]}: ${b} de ${a} vistos`;$('pb').style.width=100*b/a+'%'};
 $('rotas').onclick=e=>{const b=e.target.closest('button');if(b){rota=b.dataset.k;save();pinta()}};
 $('caps').onchange=e=>{v[e.target.id]=e.target.checked;save();pinta()};pinta();
-}</script></body></html>
+}</script><script data-goatcounter="https://guia-maratona.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
