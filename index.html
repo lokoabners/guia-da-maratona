@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Guia da maratona Marvel</title>
+<meta name="description" content="Guia em quadrinhos, em português, que explica o que assistir da Marvel, em que ordem e quando, de antes de Agents of S.H.I.E.L.D. até Vingadores: Doutor Destino. A pessoa escolhe uma rota, lê os quadros com uma lanterninha de cinema e marca o que já viu. Visual de gibi em amarelo, azul e vermelho. Checklist, ordem cronológica, guia de fã.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--k:#17163a;--y:#ffd23f;--b:#2446c8;--r:#e5383b;--w:#fffaf0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--y);color:var(--k);font:700 16px/1.45 "Comic Neue","Comic Sans MS",cursive;overflow-x:clip}
+main{max-width:640px;margin:auto;padding:0 10px 40px}
+h2{font:400 34px/1.05 Bangers,Impact,sans-serif;letter-spacing:.5px;margin:0}
+p{margin:6px 0}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:"Comic Neue","Comic Sans MS",cursive;font-weight:700}svg .s{font-family:Bangers,Impact,sans-serif;font-weight:400}
+section{margin-top:34px}
+.art{border:3px solid var(--k);margin-bottom:10px;background:var(--w)}
+#capa{margin:0 -10px}
+.box{background:var(--w);border:3px solid var(--k);padding:14px}
+#rotas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+button{font:inherit;color:var(--k);background:var(--w);border:3px solid var(--k);padding:10px;min-height:44px;text-align:left;cursor:pointer}
+button b{display:block;font:400 22px/1.1 Bangers,Impact,sans-serif;letter-spacing:.4px}
+button[aria-pressed=true]{background:var(--b);color:#fff}
+:focus-visible{outline:4px solid var(--r);outline-offset:2px}
+#prog{position:sticky;top:0;z-index:2;background:var(--k);color:#fff;padding:8px 12px;margin:0 -10px}
+#prog i{display:block;height:8px;background:#4b4a78;margin-top:5px}#prog i i{margin:0;background:var(--y);width:0}
+ol{list-style:none;margin:10px 0 0;padding:0;border:3px solid var(--k);background:var(--w)}
+li+li{border-top:2px solid var(--k)}
+label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:10px 12px;cursor:pointer}
+input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--b)}
+li b{font-size:17px;line-height:1.25;display:block}
+li small{font-size:14px;line-height:1.35;display:block}
+li.e{background:#ffe9a0}li.s{background:#dbe4ff}
+li:has(:checked) b{text-decoration:line-through}
+em{font-style:normal;background:var(--r);color:#fff;padding:0 6px;font-size:13px;display:inline-block;margin-top:3px}
+.key span{display:inline-block;padding:2px 8px;border:2px solid var(--k);margin:4px 6px 0 0;font-size:14px}
+.plano{display:grid;gap:8px;margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<div id="capa"></div>
+<section style="margin-top:14px"><h2>Escolha a sua rota</h2><div id="rotas"></div>
+<p id="desc" class="box" aria-live="polite"></p>
+<p class="key"><span style="background:#ffe9a0">Essencial</span><span style="background:#dbe4ff">Agents of S.H.I.E.L.D.</span><span style="background:#fffaf0">Para completar</span></p></section>
+<div id="prog"><span id="pt"></span><i><i id="pb"></i></i></div>
+<div id="caps"></div>
+<section><h2>Quando assistir</h2><div class="art" id="quando"></div>
+<div class="plano">
+<div class="box"><b>Rápida: 10 noites</b><p>Cerca de 21 horas, umas 2 por noite. Começando em 26 de dezembro, dá para ir ao cinema em 5 de janeiro.</p></div>
+<div class="box"><b>Essencial: 3 meses</b><p>Cerca de 60 horas. Dois filmes por fim de semana, trocando por episódios quando a vez for de série.</p></div>
+<div class="box"><b>Com S.H.I.E.L.D.: 7 meses</b><p>São 136 episódios. Um por dia útil fecha a série em 28 semanas, e os filmes ficam para o fim de semana.</p></div>
+<div class="box"><b>Completa: 1 ano</b><p>De 8 a 9 horas por semana, para terminar antes de Vingadores: Guerras Secretas, marcado para 17 de dezembro de 2027 nos Estados Unidos.</p></div>
+</div><p>Os tempos são aproximados.</p></section>
+<section><h2>Onde assistir no Brasil</h2><div class="box"><p>Disney+: a maior parte dos filmes e séries.</p><p>Homem-Aranha com Tom Holland: guias de dezembro de 2026 dizem que os filmes não estão no Disney+. Um Novo Dia está na HBO Max.</p><p>Doutor Destino: nos cinemas desde 16 de dezembro de 2026.</p><p>Os catálogos mudam. Pesquise o título no aplicativo antes de marcar a sessão.</p></div></section>
+<section><h2>Bônus: X-Men</h2><div class="box"><p>Doutor Destino também traz atores dos filmes antigos dos X-Men. Se sobrar tempo, veja X-Men (2000), X-Men 2 (2003) e Dias de um Futuro Esquecido (2014).</p></div></section>
+<p style="font-size:14px;margin-top:24px">Guia de fã, sem ligação com a Marvel ou a Disney. Zezé e Nando são personagens originais. A ordem segue a história, com alguns títulos adiados para evitar spoilers. A escolha dos essenciais é uma sugestão.</p>
+</main>
+<script>{
+const K='#17163a',Y='#ffd23f',B='#2446c8',R='#e5383b',W='#fffaf0';let u=0;
+const p=(d,f,w=3,s=K,x='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`;
+const n=(d,f,o=1)=>`<path d="${d}" fill="${f}" opacity="${o}"/>`,l=(d,w=3,s=K)=>p(d,'none',w,s);
+const c=(x,y,r,f,w=0,s=K)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
+const r=(x,y,w,h,f,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${K}" stroke-width="${q}"/>`;
+const g=(x,y,s,b)=>`<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`,rep=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
+const dots=(x,y,w,h,f,o=.35)=>{const i='d'+u++;return `<pattern id="${i}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4" cy="4" r="2" fill="${f}"/></pattern><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${i})" opacity="${o}"/>`};
+const raios=(x,y,f)=>rep(14,i=>{const a=i*Math.PI/7,q=Math.PI/14;return n(`M${x} ${y}L${x+700*Math.cos(a)} ${y+700*Math.sin(a)}L${x+700*Math.cos(a+q)} ${y+700*Math.sin(a+q)}Z`,f)});
+const tx=(x,y,L,s=15,f=K)=>L.map((t,i)=>`<text x="${x}" y="${y+i*s*1.2}" text-anchor="middle" font-size="${s}" fill="${f}">${t}</text>`).join('');
+const bal=(x,y,L,a,b)=>{const w=Math.max(...L.map(t=>t.length))*7.6+28,h=L.length*18+20,e=y+h,q=x+Math.sign(a-x)*w*.2;return p(`M${q-9} ${e-3}L${a} ${b}L${q+9} ${e-3}Z`,W)+`<rect x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="20" fill="${W}" stroke="${K}" stroke-width="3"/>`+n(`M${q-7} ${e-5}h14v5h-14z`,W)+tx(x,y+25,L)};
+const st=(x,y,t,s,f,a=0)=>`<text class="s" x="${x}" y="${y}" font-size="${s}" fill="${f}" stroke="${K}" stroke-width="8" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" transform="rotate(${a} ${x} ${y})">${t}</text>`;
+// Zezé, lanterninha de cinema
+const zeze=(m='s')=>p('M-80 150Q-78 88 -36 74L0 84L36 74Q78 88 80 150Z','#8b2f6b')+n('M36 74Q78 88 80 150H46Q52 108 24 78Z','#651f4e')+l('M0 84V150')+[104,128].map(y=>c(-10,y,4,Y,2)+c(10,y,4,Y,2)).join('')+p('M-30 72L0 88L-26 98ZM30 72L0 88L26 98Z',Y)
+ +p('M-14 42v36q14 12 28 0v-36z','#a9683f')+c(-34,-8,22,'#d9d7e2',3)+c(34,-8,22,'#d9d7e2',3)+c(-40,16,14,'#d9d7e2',3)+c(40,16,14,'#d9d7e2',3)
+ +p('M-34 -20V14Q-30 50 0 54Q30 50 34 14V-20Z','#c98555')+n('M34 -20V14Q30 50 0 54Q22 38 22 -20Z','#a9683f')
+ +p('M-34 -18Q-20 -36 0 -28Q20 -36 34 -18Q18 -12 0 -20Q-18 -12 -34 -18Z','#d9d7e2')
+ +p('M-26 -34V-60Q0 -70 26 -60V-34Q0 -26 -26 -34Z','#8b2f6b')+p('M-26 -42Q0 -34 26 -42V-34Q0 -26 -26 -34Z',Y,2)
+ +[-14,14].map(x=>c(x,4,6.5,W,2)+c(x+1,5,3.6,K)+l(`M${x-9} -9q9 -7 18 0`,3)).join('')+l('M0 8q7 9 -3 11',2)+n('M-29 18q6 -5 11 0q-5 6 -11 0zM18 18q6 -5 11 0q-5 6 -11 0z',R,.45)
+ +(m=='o'?`<ellipse cx="0" cy="35" rx="7" ry="8" fill="#5a1422" stroke="${K}" stroke-width="2"/>`:p('M-13 30q13 7 26 0q-3 13 -13 13t-13 -13z',W,2.5))+c(-39,34,5,Y,2)+c(39,34,5,Y,2);
+// Nando, o sobrinho
+const nando=(m='s',cor='#1f9e8f')=>p('M-62 150Q-62 92 -28 76H28Q62 92 62 150Z',cor)+n('M-61 118Q0 130 61 118V134Q0 146 -62 134Z',W)+l('M-61 118Q0 130 61 118M-62 134Q0 146 62 134',2)+p('M-12 46v32q12 12 24 0v-32z','#7a4a30')
+ +c(-40,10,8,'#9a6040',3)+c(40,10,8,'#7a4a30',3)+p('M-39 -14V12Q-34 54 0 56Q34 54 39 12V-14Q20 -40 -20 -36Z','#9a6040')+n('M39 -14V12Q34 54 0 56Q28 36 26 -26Z','#7a4a30')
+ +p('M-44 -2Q-54 -34 -36 -40Q-36 -62 -14 -58Q0 -74 16 -60Q38 -66 38 -42Q54 -30 44 -2L36 -16Q20 -12 14 -24Q0 -10 -12 -22Q-22 -10 -36 -16Z','#2b1a3a')
+ +[-16,16].map(x=>c(x,8,m=='o'?11:9,W,2.5)+c(x,9,5,K)+c(x-2,7,1.6,W)+l(`M${x-10} ${m=='o'?-12:-7}q10 -6 20 0`,3.5)).join('')+l('M-2 16q5 5 6 0',2)
+ +(m=='o'?`<ellipse cx="0" cy="38" rx="9" ry="10" fill="#5a1422" stroke="${K}" stroke-width="2.5"/>`:m=='f'?l('M-10 38q10 -5 20 0'):p('M-14 32q14 6 28 0q-3 14 -14 14t-14 -14z',W,2.5));
+const luz=(x,y,a,b,d,e)=>n(`M${x} ${y}L${a} ${b}L${d} ${e}Z`,'#fff4a8',.75);
+const pipoca=(x,y,s)=>g(x,y,s,rep(9,i=>c(-24+(i%5)*12,-34-(i>4?10:0)+(i%2)*4,9,W,2.5))+p('M-32 -30H32L24 40H-24Z',W)+n('M-20 -30h13l2 70h-10zM7 -30h13l-5 70h-10z',R)+l('M-32 -30H32L24 40H-24Z'));
+const poltronas=(y,f=R)=>rep(5,i=>p(`M${i*80-14} ${y+60}V${y+14}Q${i*80-12} ${y-6} ${i*80+26} ${y-6}T${i*80+62} ${y+14}V${y+60}Z`,f)+n(`M${i*80+46} ${y}Q${i*80+62} ${y+4} ${i*80+62} ${y+14}V${y+60}h-14z`,K,.25));
+const pred=(y,f,o)=>rep(8,i=>{const h=60+(i*47%80);return r(i*48-8,y-h,46,h+4,f,2.5)+rep(6,j=>r(i*48+2+(j%2)*18,y-h+12+Math.floor(j/2)*18,9,10,(i+j)%3?o:K))});
+const S=(h,b,a)=>`<svg viewBox="0 0 360 ${h}" role="group" aria-label="${a}">${b}</svg>`;
+const $=i=>document.getElementById(i);
+$('capa').innerHTML=S(500,r(0,0,360,500,B)+raios(180,300,'#3a62f0')+dots(0,240,360,260,K,.3)+luz(196,424,-60,150,60,-40)+st(180,82,'O QUE EU VEJO',43,Y,-3)+st(180,142,'PRIMEIRO?!',56,W,-3)+`<g transform="rotate(-2 180 172)">${r(26,156,308,32,R,3)}${tx(180,178,['Guia em quadrinhos da maratona Marvel'],16,W)}</g>`
+ +g(262,362,1,zeze())+g(92,374,.95,nando('o'))+g(-6,96,1,p('M206 346L250 316L262 332L218 362Z','#4a4a6a')+p('M196 340L212 330L224 356L206 366Z',Y)+c(246,338,13,'#c98555',3))+poltronas(462)+pipoca(176,462,.9)+bal(98,206,['São quantos','filmes, tia?!'],92,300)+bal(262,204,['Calma. Eu','ilumino o','caminho.'],262,276),'Capa: Nando, assustado com tantos filmes, e a tia Zezé, lanterninha de cinema.');
+$('quando').innerHTML=S(250,r(0,0,360,250,Y)+dots(0,0,360,250,R,.3)+p('M118 40H336V222H118Z',W)+p('M118 40H336V78H118Z',R)+tx(227,66,['Noites de maratona'],18,W)+rep(28,i=>{const x=130+(i%7)*29,y=90+Math.floor(i/7)*31,f=i%7>4;return r(x,y,23,24,f?Y:'#e6e9f7',2)+(f?p(`M${x+8} ${y+6}L${x+17} ${y+12}L${x+8} ${y+18}Z`,R,1.5):'')})+g(60,152,.72,nando())+bal(76,10,['Fim de semana','é filme!'],60,98),'Nando ao lado de um calendário com os fins de semana marcados para filme.');
+// título, detalhe, marcas: r rápida, e essencial, s S.H.I.E.L.D.; aviso adulto = a
+const C=[
+['Prólogo: antes da série','A série começa logo depois do primeiro Vingadores. Veja estes antes.',
+ S(270,r(0,0,360,270,'#5b2a86')+dots(0,0,360,270,K,.3)+p('M150 26H342V150H150Z',W,4)+tx(246,84,['Primeiro, os heróis.','Depois, os agentes.'],17)+luz(112,152,150,30,150,150)+g(68,190,.85,zeze())+p('M88 164L116 146L124 158L96 176Z','#4a4a6a')+poltronas(232),'Zezé projeta uma frase na tela do cinema.'),[
+ ['Capitão América: O Primeiro Vingador','Filme, 2011. Onde tudo começa, nos anos 1940.','e'],['Homem de Ferro','Filme, 2008. Abre o universo no presente.','e'],['Homem de Ferro 2','Filme, 2010. Apresenta melhor a S.H.I.E.L.D.','' ],['O Incrível Hulk','Filme, 2008. Alguns personagens voltam bem mais tarde.',''],['Thor','Filme, 2011. Entram os outros mundos e Loki.','e'],['Os Vingadores','Filme, 2012. A equipe se reúne. É a porta de entrada da série.','e']]],
+['1. Entram os agentes','Aqui a série e os filmes se cruzam. Respeite os cortes de episódio: um filme muda o rumo da primeira temporada.',
+ S(270,r(0,0,360,270,'#f28c28')+raios(180,160,'#ffa94d')+r(0,214,360,56,'#7a4a30',3)+rep(4,i=>p(`M${20+i*8} ${206-i*14}h84v14h-84z`,i%2?W:'#d8c38a'))+g(258,162,.9,nando())+p('M214 220L236 236L300 236L306 214L326 270H196Z','#c9a56a')+p('M206 108Q256 84 312 108L306 118Q256 100 212 118ZM224 100Q228 62 258 64Q290 62 292 100Q258 90 224 100Z','#c9a56a')+c(176,170,28,'#cfe8ff',5)+l('M196 190L216 214',8)+bal(100,16,['Agente Nando,','ao seu dispor!'],214,150),'Nando brinca de detetive com chapéu e lupa, ao lado de uma pilha de pastas.'),[
+ ['Homem de Ferro 3','Filme, 2013. As consequências da batalha.',''],['Agents of S.H.I.E.L.D. T1, episódios 1 a 7','Série, 2013. Conheça a equipe.','s'],['Thor: O Mundo Sombrio','Filme, 2013. O episódio 8 comenta este filme.',''],['Agents of S.H.I.E.L.D. T1, episódios 8 a 16','Série, 2013 e 2014. Pare no 16!','s'],['Capitão América 2: O Soldado Invernal','Filme, 2014. Veja antes do episódio 17.','e'],['Agents of S.H.I.E.L.D. T1, episódios 17 a 22','Série, 2014. Agora tudo faz sentido.','s'],['Guardiões da Galáxia','Filme, 2014. O lado espacial da história.','e'],['Guardiões da Galáxia Vol. 2','Filme, 2017. Passa-se no mesmo ano do primeiro.','']]],
+['2. A família cresce','Mais heróis, mais conflitos e as séries urbanas, que são para adultos.',
+ S(270,r(0,0,360,270,'#1b2a7a')+c(300,58,30,Y,3)+pred(190,'#3b4fb8',Y)+r(0,190,360,80,'#e5383b',3)+dots(0,190,360,80,K,.3)+g(250,190,.8,zeze('o'))+g(88,196,.78,nando('f'))+bal(98,14,['Posso ver','todas agora?'],88,140)+bal(256,14,['As urbanas, só','quando crescer!'],252,122),'Zezé e Nando num terraço, com a cidade à noite ao fundo.'),[
+ ['Agente Carter, T1 e T2','Série, 2015 e 2016. Volta aos anos 1940, de onde vem a agência.',''],['Agents of S.H.I.E.L.D. T2, episódios 1 a 19','Série, 2014 e 2015. A equipe se reconstrói.','s'],['Vingadores: Era de Ultron','Filme, 2015. Planta as próximas brigas.','e'],['Agents of S.H.I.E.L.D. T2, episódios 20 a 22','Série, 2015. Final de temporada.','s'],['Homem-Formiga','Filme, 2015. Um assalto divertido.',''],['Demolidor, T1 e T2','Série, 2015 e 2016. A base das séries urbanas.','a'],['Jessica Jones, T1','Série, 2015. Suspense com temas pesados.','a'],['Agents of S.H.I.E.L.D. T3, episódios 1 a 19','Série, 2015 e 2016. A história fica mais fantástica.','s'],['Capitão América: Guerra Civil','Filme, 2016. Os heróis se dividem.','e'],['Agents of S.H.I.E.L.D. T3, episódios 20 a 22','Série, 2016. Final de temporada.','s']]],
+['3. A grande batalha','O fim da primeira saga. Guerra Infinita e Ultimato pedem sessão dupla.',
+ S(280,r(0,0,360,280,R)+raios(180,120,'#ff5a4d')+st(180,66,'SESSÃO DUPLA!',44,Y,-4)+g(94,176,.85,nando('o'))+g(262,172,.85,zeze())+pipoca(178,206,1.15)+poltronas(246,B)+bal(180,84,['Traga lenço.'],252,140),'Nando e Zezé no cinema com um balde enorme de pipoca.'),[
+ ['Luke Cage, T1','Série, 2016. O herói do Harlem.','a'],['Doutor Estranho','Filme, 2016. A magia entra em cena.','e'],['Agents of S.H.I.E.L.D. T4','Série, 2016 e 2017, 22 episódios. Para muitos fãs, a melhor.','s'],['Homem-Aranha: De Volta ao Lar','Filme, 2017. O começo do Peter com os Vingadores.','e'],['Punho de Ferro, T1','Série, 2017. Prepara Os Defensores.','a'],['Os Defensores','Série, 2017. Os quatro heróis urbanos juntos.','a'],['O Justiceiro, T1','Série, 2017. Muito violenta.','a'],['Pantera Negra','Filme, 2018. Wakanda e seu povo.','e'],['Thor: Ragnarok','Filme, 2017. Termina na porta de Guerra Infinita.','e'],['Agents of S.H.I.E.L.D. T5','Série, 2017 e 2018, 22 episódios. O final acontece perto de Guerra Infinita.','s'],['Vingadores: Guerra Infinita','Filme, 2018. Tudo converge aqui.','e'],['Homem-Formiga e a Vespa','Filme, 2018. A cena pós-créditos dá spoiler do anterior.',''],['Capitã Marvel','Filme, 2019. Passa-se em 1995, mas funciona melhor aqui.',''],['Vingadores: Ultimato','Filme, 2019. O encerramento da saga.','re'],['Agents of S.H.I.E.L.D. T6 e T7','Série, 2019 e 2020, 26 episódios. A despedida da equipe.','s'],['Temporadas finais das séries urbanas','Jessica Jones T2 e T3, Luke Cage T2, Punho de Ferro T2, Demolidor T3 e O Justiceiro T2.','a']]],
+['4. Abrem-se os mundos','Multiverso quer dizer vários mundos parecidos, com versões diferentes das mesmas pessoas.',
+ S(290,r(0,0,360,290,'#2b1a5e')+rep(30,i=>c((i*83)%360,(i*47)%200,1.5,W))+[['#1f9e8f','s','#f7a8c4'],['#e5383b','o','#8fd3ff'],['#ff9f1c','f','#b8f0a0']].map((a,i)=>p(`M${14+i*114} 270V130Q${14+i*114} 78 ${66+i*114} 78T${118+i*114} 130V270Z`,a[2],4)+g(66+i*114,178,.62,nando(a[1],a[0]))).join('')+r(0,268,360,22,Y,3)+bal(180,12,['Cada porta, um mundo.','Em cada mundo, outro eu!'],180,130),'Três portas coloridas, cada uma com uma versão diferente de Nando.'),[
+ ['Loki, T1','Série, 2021. Explica as linhas do tempo.','re'],['WandaVision','Série, 2021. Luto e mistério em forma de seriado antigo.','e'],['Viúva Negra','Filme, 2021. Passa-se em 2016, mas a cena final dá spoiler.',''],['Falcão e o Soldado Invernal','Série, 2021. Prepara o novo Capitão América.',''],['Shang-Chi e a Lenda dos Dez Anéis','Filme, 2021. Ótimo mesmo sozinho.',''],['Homem-Aranha: Longe de Casa','Filme, 2019. Emenda direto no próximo.','e'],['Eternos','Filme, 2021. O final volta em Capitão América 4.',''],['Homem-Aranha: Sem Volta para Casa','Filme, 2021. O multiverso se abre.','e'],['What If...?','Série animada, 2021 a 2024. E se tudo fosse diferente?',''],['Doutor Estranho no Multiverso da Loucura','Filme, 2022. Veja WandaVision antes.','e'],['Gavião Arqueiro','Série, 2021. Boa para dezembro.',''],['Cavaleiro da Lua','Série, 2022. Quase não depende do resto.',''],['Pantera Negra: Wakanda para Sempre','Filme, 2022. Apresenta Namor.',''],['Mulher-Hulk: Defensora de Heróis','Série, 2022. Comédia de tribunal.',''],['Ms. Marvel','Série, 2022. Leva a As Marvels.',''],['Thor: Amor e Trovão','Filme, 2022. Uma aventura com humor.',''],['Lobisomem na Noite','Especial, 2022. Terror à moda antiga.',''],['Guardiões da Galáxia: Especial de Festas','Especial, 2022. Curtinho e natalino.',''],['Homem-Formiga e a Vespa: Quantumania','Filme, 2023. Mais regras do multiverso.','']]],
+['5. Rumo ao Doutor Destino','A reta final. Depois daqui, só o cinema.',
+ S(290,r(0,0,360,290,'#0f5c4c')+raios(180,60,'#167a64')+dots(0,0,360,160,K,.35)+p('M196 0L150 74H184L160 140L238 54H202L232 0Z',Y)+pred(214,'#0b3b38','#9ff0c8')+r(0,212,360,78,'#5b2a86',3)+g(92,206,.82,nando('o'))+g(268,202,.82,zeze())+bal(84,18,['É agora?'],92,144)+bal(276,18,['É agora! Pegue','o casaco.'],268,130),'Raio verde e amarelo sobre a cidade; Nando e Zezé saem para o cinema.'),[
+ ['Guardiões da Galáxia Vol. 3','Filme, 2023. Despedida da equipe.',''],['Invasão Secreta','Série, 2023. Espionagem.',''],['As Marvels','Filme, 2023. Fique para a cena extra.',''],['Loki, T2','Série, 2023. Peça central desta saga.','re'],['Eco','Série, 2024. Ligada a Gavião Arqueiro e Demolidor.','a'],['Agatha Desde Sempre','Série, 2024. Continua WandaVision.',''],['Deadpool & Wolverine','Filme, 2024. Liga os X-Men antigos a esta história.','rea'],['Coração de Ferro','Série, 2025. Continua Wakanda para Sempre.',''],['Demolidor: Renascido, T1 e T2','Série, 2025 e 2026. Retoma as séries urbanas.','a'],['O Justiceiro: Uma Última Morte','Especial, 2026. Vem depois de Demolidor: Renascido.','a'],['Magnum','Série, 2026. Bastidores de Hollywood.',''],['Capitão América: Admirável Mundo Novo','Filme, 2025. O novo Capitão assume.','re'],['Thunderbolts*','Filme, 2025. Forma uma equipe importante.','re'],['Quarteto Fantástico: Primeiros Passos','Filme, 2025. Apresenta a família em outro mundo.','re'],['Homem-Aranha: Um Novo Dia','Filme, 2026. Continua Sem Volta para Casa.',''],['VisionQuest','Série, 2026. Continua a história do Visão.',''],['Vingadores: Doutor Destino','Filme, 2026. Nos cinemas!','re']]]];
+const T={r:['Rápida','Quero ir logo ao cinema','O mínimo para entender Doutor Destino: cerca de 21 horas antes do cinema. Contém spoilers de tudo que veio antes.'],e:['Essencial','A história principal','21 filmes e 3 temporadas de série, mais Doutor Destino no cinema. É a melhor rota para quem nunca viu nada.'],s:['Com S.H.I.E.L.D.','Essencial + a série','A rota essencial com as 7 temporadas de Agents of S.H.I.E.L.D. encaixadas nos pontos certos.'],c:['Completa','Tudo, na ordem','Todos os filmes principais, séries e especiais desta linha do tempo.']};
+let rota='s',v={};try{v=JSON.parse(localStorage.guia||'{}');rota=T[localStorage.rota]?localStorage.rota:'s'}catch(e){}
+const save=()=>{try{localStorage.guia=JSON.stringify(v);localStorage.rota=rota}catch(e){}};
+const ok=t=>rota=='c'||t.includes(rota)||(rota=='s'&&t.includes('e'));
+$('rotas').innerHTML=Object.entries(T).map(([k,t])=>`<button id="r-${k}" data-k="${k}"><b>${t[0]}</b>${t[1]}</button>`).join('');
+$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><ol>${L.map(([n,x,m],j)=>`<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`).join('')}</ol></section>`).join('');
+const li=[...document.querySelectorAll('#caps li')];
+const pinta=()=>{let a=0,b=0;for(const e of li){const s=ok(e.dataset.m),x=e.querySelector('input');e.hidden=!s;x.checked=!!v[x.id];if(s){a++;b+=x.checked}}
+ document.querySelectorAll('#caps section').forEach(s=>s.hidden=!s.querySelector('li:not([hidden])'));
+ document.querySelectorAll('#rotas button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==rota));$('desc').textContent=T[rota][2];$('pt').textContent=`Rota ${T[rota][0]}: ${b} de ${a} vistos`;$('pb').style.width=100*b/a+'%'};
+$('rotas').onclick=e=>{const b=e.target.closest('button');if(b){rota=b.dataset.k;save();pinta()}};
+$('caps').onchange=e=>{v[e.target.id]=e.target.checked;save();pinta()};pinta();
+}</script></body></html>
