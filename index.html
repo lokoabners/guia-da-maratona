@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Guia da maratona Marvel</title>
-<meta name="description" content="Guia ilustrado em português que explica o que assistir da Marvel, em que ordem e quando, de antes de Agents of S.H.I.E.L.D. até Vingadores: Doutor Destino. A pessoa escolhe uma rota e marca o que já viu. Visual escuro de capa de HQ, com um emblema e um personagem original para cada fase. Checklist, ordem cronológica, guia de fã.">
+<meta name="description" content="Guia ilustrado em português que explica o que assistir da Marvel, em que ordem e quando, de antes de Agents of S.H.I.E.L.D. até Vingadores: Doutor Destino. A pessoa escolhe uma rota, lê um resumo curto e as conexões de cada título e marca o que já viu. Visual escuro de capa de HQ, com um emblema e um personagem original para cada fase. Checklist, ordem cronológica, guia de fã.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +30,7 @@ label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:12p
 input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--r)}
 li b{font-size:17px;line-height:1.3;display:block}
 li small{font-size:15px;line-height:1.4;display:block;color:#c9c4b8}
+.h,.k{display:block;margin-top:6px;line-height:1.45}.k{font-size:15px;color:#ffc9a3}li.s .k{color:#a9d0ff}
 li.e{background:#46170f}li.s{background:#142f57}
 li:has(:checked) b{text-decoration:line-through;opacity:.65}
 em{font-style:normal;font-weight:700;border:1px solid var(--w);padding:0 7px;font-size:13px;display:inline-block;margin-top:5px}
@@ -41,7 +42,7 @@ em{font-style:normal;font-weight:700;border:1px solid var(--w);padding:0 7px;fon
 <section style="margin-top:14px"><h2>Escolha a sua rota</h2><div id="rotas"></div>
 <p id="desc" class="box" aria-live="polite"></p>
 <p class="key"><span style="background:#46170f">Essencial</span><span style="background:#142f57">Agents of S.H.I.E.L.D.</span><span style="background:#1b1b24">Para completar</span></p></section>
-<section><h2>Por que nesta ordem</h2><p>Alguns filmes entregam o final de outros. A ordem segue a história, mas adia os títulos que dão spoiler. Cada fase tem um emblema: siga os seis até o cinema. Na capa está o Coro: milhares de rádios antigos que aprenderam a pensar juntos.</p><div class="art" id="emb"></div></section>
+<section><h2>Por que nesta ordem</h2><p>Alguns filmes entregam o final de outros. A ordem segue a história, mas adia os títulos que dão spoiler. Cada fase tem um emblema: siga os seis até o cinema. Os resumos contam só o ponto de partida, mas podem citar o que veio antes: leia na ordem. Na capa está o Coro: milhares de rádios antigos que aprenderam a pensar juntos.</p><div class="art" id="emb"></div></section>
 <div id="prog"><span id="pt"></span><i><i id="pb"></i></i></div>
 <div id="caps"></div>
 <section><h2>Quando assistir</h2><div class="art" id="quando"></div>
@@ -141,13 +142,91 @@ const C=[
 ['5. Rumo ao Doutor Destino','A reta final. Depois daqui, só o cinema.',
  cena[5],[
  ['Guardiões da Galáxia Vol. 3','Filme, 2023. Despedida da equipe.',''],['Invasão Secreta','Série, 2023. Espionagem.',''],['As Marvels','Filme, 2023. Fique para a cena extra.',''],['Loki, T2','Série, 2023. Peça central desta saga.','re'],['Eco','Série, 2024. Ligada a Gavião Arqueiro e Demolidor.','a'],['Agatha Desde Sempre','Série, 2024. Continua WandaVision.',''],['Deadpool & Wolverine','Filme, 2024. Liga os X-Men antigos a esta história.','rea'],['Coração de Ferro','Série, 2025. Continua Wakanda para Sempre.',''],['Demolidor: Renascido, T1 e T2','Série, 2025 e 2026. Retoma as séries urbanas.','a'],['O Justiceiro: Uma Última Morte','Especial, 2026. Vem depois de Demolidor: Renascido.','a'],['Magnum','Série, 2026. Bastidores de Hollywood.',''],['Capitão América: Admirável Mundo Novo','Filme, 2025. O novo Capitão assume.','re'],['Thunderbolts*','Filme, 2025. Forma uma equipe importante.','re'],['Quarteto Fantástico: Primeiros Passos','Filme, 2025. Apresenta a família em outro mundo.','re'],['Homem-Aranha: Um Novo Dia','Filme, 2026. Continua Sem Volta para Casa.',''],['VisionQuest','Série, 2026. Continua a história do Visão.',''],['Vingadores: Doutor Destino','Filme, 2026. Nos cinemas!','re']]]];
+// resumo sem spoiler e conexão, na mesma ordem dos títulos em C
+const H=[
+["Um rapaz franzino quer lutar na Segunda Guerra, topa um experimento militar e vira a esperança dos Aliados.", "Agente Carter e os segredos que a S.H.I.E.L.D. guarda décadas depois."],
+["Um fabricante de armas é sequestrado e constrói uma armadura para fugir. Depois disso, não consegue mais ser o mesmo.", "Os Vingadores: a cena pós-créditos planta a ideia da equipe."],
+["Tony Stark é famoso, está doente e tem um inimigo com motivos para odiar sua família.", "Os Vingadores e a S.H.I.E.L.D., que passa a vigiar Tony de perto."],
+["Um cientista foge do exército enquanto procura a cura para o monstro que carrega dentro de si.", "Mulher-Hulk e Capitão América 4, que retomam pontas deste filme."],
+["Um príncipe arrogante perde os poderes e é mandado à Terra para aprender humildade. O irmão aproveita a ausência.", "Os Vingadores, onde a briga de família vira problema de todos."],
+["Seis pessoas que mal se suportam precisam impedir uma invasão alienígena em Nova York.", "Agents of S.H.I.E.L.D.: a série começa com o mundo ainda assustado com essa batalha."],
+["Sem conseguir dormir desde Nova York, Tony provoca um terrorista e perde quase tudo.", "S.H.I.E.L.D. T1, que investiga a mesma tecnologia perigosa logo no começo."],
+["O agente Coulson, que todos davam como morto, reúne uma equipe num avião para investigar casos estranhos. Como ele voltou é o grande mistério.", "Os Vingadores e Homem de Ferro 3."],
+["Uma força antiga ameaça apagar a luz do universo, e Thor precisa confiar em quem menos merece.", "S.H.I.E.L.D. T1, episódio 8, em que a equipe limpa a bagunça deixada em Londres."],
+["A equipe caça um inimigo que parece prever cada passo dela, e Coulson chega perto da verdade sobre si mesmo.", "O Soldado Invernal, que muda tudo a partir daqui."],
+["Steve Rogers descobre que não pode confiar nem em quem lhe dá ordens, e um assassino lendário vem atrás dele.", "S.H.I.E.L.D. T1, episódio 17: a série sente o golpe na mesma hora."],
+["O chão some debaixo da equipe. Sem apoio e sem saber quem é aliado, ela precisa decidir em quem confiar.", "O Soldado Invernal e o começo da T2."],
+["Um ladrão, uma assassina, um brutamontes, um guaxinim e uma árvore roubam a esfera errada e viram a última esperança da galáxia.", "Guerra Infinita: a esfera faz parte de algo bem maior."],
+["Peter Quill finalmente conhece o pai, e a família que ele escolheu começa a rachar.", "Guardiões Vol. 3 e Ultimato, pelos laços entre as irmãs Gamora e Nebulosa."],
+["No pós-guerra, Peggy Carter é tratada como secretária, mas vive como espiã às escondidas.", "S.H.I.E.L.D.: mostra as raízes da agência e o mordomo Jarvis, da família Stark."],
+["Trabalhando nas sombras, a equipe disputa um artefato alienígena. O passado de Skye esconde mais do que ela imagina.", "Era de Ultron e a chegada dos Inumanos à história."],
+["Tony cria uma inteligência artificial para proteger o mundo. Ela conclui que o problema é a humanidade.", "Guerra Civil, WandaVision e VisionQuest nascem do que acontece aqui."],
+["A equipe fica no meio de um conflito entre humanos e pessoas com poderes, e a guerra chega à família.", "Era de Ultron: o episódio anterior ajuda a preparar o filme."],
+["Um ladrão recém-saído da prisão ganha um traje que encolhe e precisa fazer o assalto da vida dele.", "Guerra Civil e Ultimato, em que o tamanho dele faz diferença."],
+["De dia, um advogado cego defende gente comum. À noite, enfrenta o homem que quer comandar o bairro.", "Os Defensores, O Justiceiro e Demolidor: Renascido."],
+["Uma detetive com superforça e muitas cicatrizes reencontra o homem que controlava sua mente.", "Luke Cage, que aparece aqui primeiro, e Os Defensores."],
+["Pessoas comuns ganham poderes pelo mundo, e algo muito antigo quer voltar do outro lado do universo.", "T2 da série e Guerra Civil, com o mesmo debate: quem controla os poderosos?"],
+["Uma lei para controlar heróis separa amigos, e um atentado transforma a discussão em briga.", "Pantera Negra, De Volta ao Lar e Viúva Negra partem daqui."],
+["Um inimigo com o poder de dominar mentes prepara seu plano final, e uma visão avisa que alguém da equipe vai morrer.", "Guerra Civil e o clima de perseguição da T4."],
+["Um homem à prova de balas só quer sossego, até o crime tomar conta do seu bairro.", "Jessica Jones e Os Defensores."],
+["Um cirurgião brilhante perde o movimento das mãos, procura cura em um templo e encontra a magia.", "Thor: Ragnarok, Guerra Infinita e Sem Volta para Casa."],
+["Três histórias em uma: um motoqueiro em chamas, robôs iguaizinhos a pessoas e uma realidade em que tudo saiu errado.", "O livro Darkhold, que volta em outra versão em WandaVision."],
+["Um adolescente quer provar que merece ser Vingador e descobre um vilão perto demais de casa.", "Guerra Civil, onde Peter estreia, e Longe de Casa."],
+["Dado como morto há 15 anos, um herdeiro volta a Nova York com um punho que brilha e muita coisa para explicar.", "Os Defensores, contra a mesma organização secreta."],
+["Quatro heróis que não querem formar equipe descobrem que caçam o mesmo inimigo.", "Demolidor, Jessica Jones, Luke Cage e Punho de Ferro, todos de uma vez."],
+["Um ex-fuzileiro que perdeu a família descobre a conspiração por trás das mortes.", "Demolidor T2, onde ele aparece primeiro, e Uma Última Morte."],
+["Um novo rei assume um país secreto e avançado, e um rival com razões de sobra desafia o trono.", "Guerra Infinita, que passa por Wakanda, e Wakanda para Sempre."],
+["Thor cai num planeta de gladiadores enquanto a irmã que ele não conhecia toma sua casa.", "Guerra Infinita: assista logo em seguida, se puder."],
+["A equipe acorda no espaço, em um futuro no qual a Terra foi destruída, e precisa descobrir como impedir isso.", "Guerra Infinita, citada na reta final da temporada."],
+["Um conquistador busca seis joias capazes de mudar o universo, e todos os heróis tentam impedi-lo.", "Quase todos os filmes anteriores e, sem demora, Ultimato."],
+["Preso em casa, Scott precisa ajudar a resgatar alguém perdido há 30 anos num mundo minúsculo.", "Ultimato: o mundo quântico vai ser importante."],
+["Uma guerreira espacial cai na Terra dos anos 1990 e percebe que a própria memória mente.", "Ultimato, As Marvels e o começo da história de Nick Fury."],
+["Depois da maior derrota de suas vidas, os heróis ganham uma última chance, improvável e arriscada.", "Tudo que veio antes e Loki, que nasce de uma cena deste filme."],
+["Primeiro, um estranho com rosto conhecido. Depois, uma corrida pelo tempo para salvar a própria S.H.I.E.L.D.", "Agente Carter, com um reencontro especial. A série segue seu próprio caminho após a T5."],
+["Cada herói urbano encara as consequências do que fez, e o maior inimigo do Demolidor volta ao jogo.", "Demolidor: Renascido, que retoma esses personagens."],
+["Um Loki fora do seu tempo é preso pela polícia das linhas temporais e recebe uma missão: caçar a si mesmo.", "Ultimato, Loki T2, Quantumania e Deadpool & Wolverine."],
+["Wanda e Visão levam uma vida perfeita dentro de um seriado antigo. Perfeita demais.", "Multiverso da Loucura, Agatha Desde Sempre e VisionQuest."],
+["Natasha volta à família falsa da infância para derrubar o lugar que a transformou em arma.", "Gavião Arqueiro e Thunderbolts*, por causa de Yelena."],
+["Sam e Bucky, que mal se aguentam, perseguem um grupo rebelde e discutem quem pode carregar um símbolo.", "Capitão América 4 e Thunderbolts*."],
+["Um manobrista escondeu de todos quem é seu pai. Agora o pai mandou buscá-lo.", "A cena final aponta para os Vingadores, e um velho inimigo do Homem de Ferro 3 reaparece."],
+["Peter só queria férias na Europa com os amigos, mas monstros e um novo herói misterioso atrapalham tudo.", "Ultimato, visto antes, e Sem Volta para Casa, que começa no minuto seguinte."],
+["Seres imortais vivem escondidos entre nós há 7 mil anos, até descobrirem o verdadeiro motivo da sua missão.", "Capitão América 4, que lida com o que sobrou no oceano."],
+["Peter pede um feitiço para recuperar a vida normal. O feitiço dá errado e traz visitas de outros mundos.", "Multiverso da Loucura e Um Novo Dia, além dos filmes antigos do Homem-Aranha."],
+["Cada episódio muda uma decisão e mostra um universo diferente. E se Peggy tivesse tomado o soro?", "Loki T1 e Multiverso da Loucura, com ideias parecidas."],
+["Uma garota que pula entre universos é perseguida, e Strange vai atrás de ajuda com a pessoa errada.", "WandaVision, Sem Volta para Casa e a ideia de mundos em colisão de Doutor Destino."],
+["Clint quer passar o Natal em casa, mas uma jovem fã veste o traje errado e arrasta os dois para a máfia.", "Viúva Negra, Eco e Demolidor."],
+["Um vendedor de museu sofre apagões e descobre que divide o corpo com um mercenário a serviço de um deus egípcio.", "Quase nada: é uma ótima escolha para ver sozinha."],
+["Wakanda está de luto quando um reino submerso surge disposto a tudo para continuar em segredo.", "Coração de Ferro, que nasce aqui, e Doutor Destino."],
+["Uma advogada ganha os poderes do primo Hulk e vira especialista em casos de super-heróis, falando direto com você.", "O Incrível Hulk, Demolidor e o Mago Supremo Wong."],
+["Uma adolescente fã da Capitã Marvel ganha poderes ligados à história da própria família.", "As Marvels, que continua a última cena."],
+["Thor sai atrás de um assassino de deuses e reencontra a ex-namorada empunhando seu antigo martelo.", "Ultimato e os dois primeiros filmes do Thor."],
+["Caçadores de monstros disputam uma relíquia numa mansão, e um deles esconde um segredo.", "Quase nada: em uma hora, abre a porta para os monstros."],
+["Drax e Mantis decidem dar a Peter o melhor presente de Natal: um astro de Hollywood, sequestrado.", "Guardiões Vol. 3, com uma revelação importante para a equipe."],
+["A família de Scott é sugada para o mundo quântico, governado por um exilado que quer sair de lá.", "Loki T1 e T2, por causa de Kang."],
+["Para salvar Rocket, a equipe encara o cientista cruel que o criou.", "Vol. 1, Vol. 2 e o Especial de Festas."],
+["Alienígenas que copiam qualquer rosto se infiltram nos governos, e Fury não sabe mais em quem confiar.", "Capitã Marvel, onde esses alienígenas aparecem primeiro."],
+["Três heroínas trocam de lugar sempre que usam seus poderes e precisam aprender a lutar juntas.", "Capitã Marvel, WandaVision, Ms. Marvel e os X-Men."],
+["Loki escorrega entre passado e futuro enquanto tenta salvar todas as linhas do tempo.", "Deadpool & Wolverine e o multiverso de Doutor Destino."],
+["Maya foge para a cidade natal e precisa encarar o tio criminoso e a família que deixou para trás.", "Gavião Arqueiro, antes, e Demolidor: Renascido, depois."],
+["Uma bruxa sem poderes monta um coven improvável e parte por uma estrada mágica que pode matar todas.", "WandaVision, antes, e VisionQuest, depois."],
+["Deadpool descobre que seu mundo vai acabar e recruta o pior Wolverine possível.", "Loki e os filmes antigos dos X-Men e do Quarteto."],
+["De volta a Chicago, Riri constrói sua armadura com dinheiro de gente perigosa, e a magia cobra a conta.", "Wakanda para Sempre e Homem de Ferro."],
+["Matt tenta viver só como advogado, mas seu maior inimigo conquista a prefeitura e declara guerra aos vigilantes.", "Demolidor T1 a T3, Eco e O Justiceiro."],
+["Frank Castle tenta largar a vingança, mas é puxado de volta para a luta.", "Demolidor: Renascido, antes, e Um Novo Dia, depois."],
+["Um ator azarado disputa o papel da vida num filme de super-herói e precisa esconder que tem poderes de verdade.", "Homem de Ferro 3 e Shang-Chi, por causa do ator Trevor Slattery."],
+["O novo Capitão investiga um atentado que envolve o presidente dos Estados Unidos.", "O Incrível Hulk, Eternos e Falcão e o Soldado Invernal."],
+["Um grupo de desajustados cai numa armadilha e precisa cooperar para enfrentar uma ameaça que nasce da solidão.", "Viúva Negra, Falcão e o Soldado Invernal e, direto, Doutor Destino."],
+["Numa Terra retrofuturista, uma família de heróis espera um bebê quando um devorador de planetas faz uma exigência terrível.", "Doutor Destino: fique até a cena no meio dos créditos."],
+["Quatro anos depois, Peter é adulto, protege Nova York em tempo integral e enfrenta uma ameaça que ninguém vê.", "Sem Volta para Casa e O Justiceiro, que divide a tela com ele."],
+["Visão vive escondido, é caçado e foge com um garoto misterioso, com a voz de Ultron dentro da cabeça.", "Era de Ultron, WandaVision e Agatha Desde Sempre."],
+["Heróis de três universos entram em rota de colisão e precisam superar a desconfiança para enfrentar o Doutor Destino.", "Loki, Thunderbolts*, Quarteto Fantástico e X-Men. Continua em Guerras Secretas."]];
 const F=[['Aurora Vidal, a Vigia da Alvorada.','Guarda a primeira luz de cada dia em frascos.'],['A Arquivista.','Risca um nome, e a pessoa some da história.'],['Dom Reverso.','Troca de lugar com o reflexo das vítimas.'],['Inácio Brasa, o Ferreiro do Eclipse.','Forja ferramentas com rochas caídas do céu.'],['Lia Umbral, a Andarilha das Portas.','Entra por qualquer porta e nunca volta pela mesma.'],['O Colecionador de Marés.','Prende oceanos em aquários e deixa mundos secos.']];
 const T={r:['Rápida','Quero ir logo ao cinema','O mínimo para entender Doutor Destino: cerca de 21 horas antes do cinema. Contém spoilers de tudo que veio antes.'],e:['Essencial','A história principal','21 filmes e 3 temporadas de série, mais Doutor Destino no cinema. É a melhor rota para quem nunca viu nada.'],s:['Com S.H.I.E.L.D.','Essencial + a série','A rota essencial com as 7 temporadas de Agents of S.H.I.E.L.D. encaixadas nos pontos certos.'],c:['Completa','Tudo, na ordem','Todos os filmes principais, séries e especiais desta linha do tempo.']};
 let rota='s',v={};try{v=JSON.parse(localStorage.guia||'{}');rota=T[localStorage.rota]?localStorage.rota:'s'}catch(e){}
 const save=()=>{try{localStorage.guia=JSON.stringify(v);localStorage.rota=rota}catch(e){}};
 const ok=t=>rota=='c'||t.includes(rota)||(rota=='s'&&t.includes('e'));
 $('rotas').innerHTML=Object.entries(T).map(([k,t])=>`<button id="r-${k}" data-k="${k}"><b>${t[0]}</b>${t[1]}</button>`).join('');
-$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><p class="fig"><b>${F[i][0]}</b> ${F[i][1]}</p><ol>${L.map(([n,x,m],j)=>`<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`).join('')}</ol></section>`).join('');
+let q=0;$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><p class="fig"><b>${F[i][0]}</b> ${F[i][1]}</p><ol>${L.map(([n,x,m],j)=>{const [h,k]=H[q++];return `<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small><span class="h">${h}</span><span class="k"><strong>Conecta com:</strong> ${k}</span>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`}).join('')}</ol></section>`).join('');
 const li=[...document.querySelectorAll('#caps li')];
 const pinta=()=>{let a=0,b=0;for(const e of li){const s=ok(e.dataset.m),x=e.querySelector('input');e.hidden=!s;x.checked=!!v[x.id];if(s){a++;b+=x.checked}}
  document.querySelectorAll('#caps section').forEach(s=>s.hidden=!s.querySelector('li:not([hidden])'));
