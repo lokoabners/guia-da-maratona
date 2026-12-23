@@ -1,46 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Guia da maratona Marvel</title>
-<meta name="description" content="Guia em quadrinhos, em português, que explica o que assistir da Marvel, em que ordem e quando, de antes de Agents of S.H.I.E.L.D. até Vingadores: Doutor Destino. A pessoa escolhe uma rota, lê os quadros com uma lanterninha de cinema e marca o que já viu. Visual de gibi em amarelo, azul e vermelho. Checklist, ordem cronológica, guia de fã.">
+<meta name="description" content="Guia ilustrado em português que explica o que assistir da Marvel, em que ordem e quando, de antes de Agents of S.H.I.E.L.D. até Vingadores: Doutor Destino. A pessoa escolhe uma rota e marca o que já viu. Visual escuro de capa de HQ, com um emblema e um personagem original para cada fase. Checklist, ordem cronológica, guia de fã.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--k:#17163a;--y:#ffd23f;--b:#2446c8;--r:#e5383b;--w:#fffaf0}
+:root{color-scheme:dark;--k:#0c0c11;--w:#f5efe2;--c:#1b1b24;--l:#3b3b49;--r:#ff4a2b}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--y);color:var(--k);font:700 16px/1.45 "Comic Neue","Comic Sans MS",cursive;overflow-x:clip}
-main{max-width:640px;margin:auto;padding:0 10px 40px}
-h2{font:400 34px/1.05 Bangers,Impact,sans-serif;letter-spacing:.5px;margin:0}
-p{margin:6px 0}
+body{margin:0;background:var(--k);color:var(--w);font:500 16px/1.5 Barlow,Arial,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:auto;padding:0 14px 48px}
+h2{font:400 36px/1.08 Anton,Impact,"Arial Narrow",sans-serif;margin:0;text-wrap:balance}
+p{margin:8px 0}
 svg{display:block;width:100%;height:auto}
-svg text{font-family:"Comic Neue","Comic Sans MS",cursive;font-weight:700}svg .s{font-family:Bangers,Impact,sans-serif;font-weight:400}
-section{margin-top:34px}
-.art{border:3px solid var(--k);margin-bottom:10px;background:var(--w)}
-#capa{margin:0 -10px}
-.box{background:var(--w);border:3px solid var(--k);padding:14px}
-#rotas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
-button{font:inherit;color:var(--k);background:var(--w);border:3px solid var(--k);padding:10px;min-height:44px;text-align:left;cursor:pointer}
-button b{display:block;font:400 22px/1.1 Bangers,Impact,sans-serif;letter-spacing:.4px}
-button[aria-pressed=true]{background:var(--b);color:#fff}
-:focus-visible{outline:4px solid var(--r);outline-offset:2px}
-#prog{position:sticky;top:0;z-index:2;background:var(--k);color:#fff;padding:8px 12px;margin:0 -10px}
-#prog i{display:block;height:8px;background:#4b4a78;margin-top:5px}#prog i i{margin:0;background:var(--y);width:0}
-ol{list-style:none;margin:10px 0 0;padding:0;border:3px solid var(--k);background:var(--w)}
-li+li{border-top:2px solid var(--k)}
-label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:10px 12px;cursor:pointer}
-input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--b)}
-li b{font-size:17px;line-height:1.25;display:block}
-li small{font-size:14px;line-height:1.35;display:block}
-li.e{background:#ffe9a0}li.s{background:#dbe4ff}
-li:has(:checked) b{text-decoration:line-through}
-em{font-style:normal;background:var(--r);color:#fff;padding:0 6px;font-size:13px;display:inline-block;margin-top:3px}
-.key span{display:inline-block;padding:2px 8px;border:2px solid var(--k);margin:4px 6px 0 0;font-size:14px}
-.plano{display:grid;gap:8px;margin-top:10px}
+svg text{font-family:Anton,Impact,"Arial Narrow",sans-serif}
+section{margin-top:52px}
+.art{margin:14px -14px 0}#capa{margin:0 -14px}
+.box{background:var(--c);padding:14px 16px}
+#rotas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 8px}
+button{font:inherit;font-size:15px;color:var(--w);background:var(--c);border:2px solid var(--l);padding:12px;min-height:44px;text-align:left;cursor:pointer}
+button b{display:block;font:400 21px/1.2 Anton,Impact,"Arial Narrow",sans-serif}
+button[aria-pressed=true]{background:var(--w);color:var(--k);border-color:var(--w)}
+:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+#prog{position:sticky;top:0;z-index:2;background:var(--k);font-weight:700;padding:10px 14px;margin:24px -14px 0;border-bottom:2px solid var(--l)}
+#prog i{display:block;height:6px;background:var(--l);margin-top:6px}#prog i i{margin:0;background:var(--r);width:0}
+.fig{margin:0 -14px;padding:10px 14px 14px;background:var(--k);font-size:15px;color:#c9c4b8}.fig b{color:var(--w)}
+ol{list-style:none;margin:0 -14px;padding:0;background:var(--c)}
+li+li{border-top:1px solid var(--l)}
+label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:12px 14px;cursor:pointer}
+input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--r)}
+li b{font-size:17px;line-height:1.3;display:block}
+li small{font-size:15px;line-height:1.4;display:block;color:#c9c4b8}
+li.e{background:#46170f}li.s{background:#142f57}
+li:has(:checked) b{text-decoration:line-through;opacity:.65}
+em{font-style:normal;font-weight:700;border:1px solid var(--w);padding:0 7px;font-size:13px;display:inline-block;margin-top:5px}
+.key span{display:inline-block;padding:3px 10px;margin:4px 6px 0 0;font-size:14px;font-weight:700}
+.plano{display:grid;gap:8px;margin-top:8px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
 <div id="capa"></div>
 <section style="margin-top:14px"><h2>Escolha a sua rota</h2><div id="rotas"></div>
 <p id="desc" class="box" aria-live="polite"></p>
-<p class="key"><span style="background:#ffe9a0">Essencial</span><span style="background:#dbe4ff">Agents of S.H.I.E.L.D.</span><span style="background:#fffaf0">Para completar</span></p></section>
+<p class="key"><span style="background:#46170f">Essencial</span><span style="background:#142f57">Agents of S.H.I.E.L.D.</span><span style="background:#1b1b24">Para completar</span></p></section>
+<section><h2>Por que nesta ordem</h2><p>Alguns filmes entregam o final de outros. A ordem segue a história, mas adia os títulos que dão spoiler. Cada fase tem um emblema: siga os seis até o cinema. Na capa está o Coro: milhares de rádios antigos que aprenderam a pensar juntos.</p><div class="art" id="emb"></div></section>
 <div id="prog"><span id="pt"></span><i><i id="pb"></i></i></div>
 <div id="caps"></div>
 <section><h2>Quando assistir</h2><div class="art" id="quando"></div>
@@ -52,69 +53,101 @@ em{font-style:normal;background:var(--r);color:#fff;padding:0 6px;font-size:13px
 </div><p>Os tempos são aproximados.</p></section>
 <section><h2>Onde assistir no Brasil</h2><div class="box"><p>Disney+: a maior parte dos filmes e séries.</p><p>Homem-Aranha com Tom Holland: guias de dezembro de 2026 dizem que os filmes não estão no Disney+. Um Novo Dia está na HBO Max.</p><p>Doutor Destino: nos cinemas desde 16 de dezembro de 2026.</p><p>Os catálogos mudam. Pesquise o título no aplicativo antes de marcar a sessão.</p></div></section>
 <section><h2>Bônus: X-Men</h2><div class="box"><p>Doutor Destino também traz atores dos filmes antigos dos X-Men. Se sobrar tempo, veja X-Men (2000), X-Men 2 (2003) e Dias de um Futuro Esquecido (2014).</p></div></section>
-<p style="font-size:14px;margin-top:24px">Guia de fã, sem ligação com a Marvel ou a Disney. Zezé e Nando são personagens originais. A ordem segue a história, com alguns títulos adiados para evitar spoilers. A escolha dos essenciais é uma sugestão.</p>
+<p style="font-size:14px;margin-top:24px">Guia de fã, sem ligação com a Marvel ou a Disney. Os emblemas, as ilustrações e os personagens desenhados aqui são originais e não fazem parte dos filmes. A ordem segue a história, com alguns títulos adiados para evitar spoilers. A escolha dos essenciais é uma sugestão.</p>
 </main>
 <script>{
-const K='#17163a',Y='#ffd23f',B='#2446c8',R='#e5383b',W='#fffaf0';let u=0;
-const p=(d,f,w=3,s=K,x='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`;
-const n=(d,f,o=1)=>`<path d="${d}" fill="${f}" opacity="${o}"/>`,l=(d,w=3,s=K)=>p(d,'none',w,s);
-const c=(x,y,r,f,w=0,s=K)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`;
-const r=(x,y,w,h,f,q=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${K}" stroke-width="${q}"/>`;
-const g=(x,y,s,b)=>`<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`,rep=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
-const dots=(x,y,w,h,f,o=.35)=>{const i='d'+u++;return `<pattern id="${i}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4" cy="4" r="2" fill="${f}"/></pattern><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${i})" opacity="${o}"/>`};
-const raios=(x,y,f)=>rep(14,i=>{const a=i*Math.PI/7,q=Math.PI/14;return n(`M${x} ${y}L${x+700*Math.cos(a)} ${y+700*Math.sin(a)}L${x+700*Math.cos(a+q)} ${y+700*Math.sin(a+q)}Z`,f)});
-const tx=(x,y,L,s=15,f=K)=>L.map((t,i)=>`<text x="${x}" y="${y+i*s*1.2}" text-anchor="middle" font-size="${s}" fill="${f}">${t}</text>`).join('');
-const bal=(x,y,L,a,b)=>{const w=Math.max(...L.map(t=>t.length))*7.6+28,h=L.length*18+20,e=y+h,q=x+Math.sign(a-x)*w*.2;return p(`M${q-9} ${e-3}L${a} ${b}L${q+9} ${e-3}Z`,W)+`<rect x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="20" fill="${W}" stroke="${K}" stroke-width="3"/>`+n(`M${q-7} ${e-5}h14v5h-14z`,W)+tx(x,y+25,L)};
-const st=(x,y,t,s,f,a=0)=>`<text class="s" x="${x}" y="${y}" font-size="${s}" fill="${f}" stroke="${K}" stroke-width="8" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" transform="rotate(${a} ${x} ${y})">${t}</text>`;
-// Zezé, lanterninha de cinema
-const zeze=(m='s')=>p('M-80 150Q-78 88 -36 74L0 84L36 74Q78 88 80 150Z','#8b2f6b')+n('M36 74Q78 88 80 150H46Q52 108 24 78Z','#651f4e')+l('M0 84V150')+[104,128].map(y=>c(-10,y,4,Y,2)+c(10,y,4,Y,2)).join('')+p('M-30 72L0 88L-26 98ZM30 72L0 88L26 98Z',Y)
- +p('M-14 42v36q14 12 28 0v-36z','#a9683f')+c(-34,-8,22,'#d9d7e2',3)+c(34,-8,22,'#d9d7e2',3)+c(-40,16,14,'#d9d7e2',3)+c(40,16,14,'#d9d7e2',3)
- +p('M-34 -20V14Q-30 50 0 54Q30 50 34 14V-20Z','#c98555')+n('M34 -20V14Q30 50 0 54Q22 38 22 -20Z','#a9683f')
- +p('M-34 -18Q-20 -36 0 -28Q20 -36 34 -18Q18 -12 0 -20Q-18 -12 -34 -18Z','#d9d7e2')
- +p('M-26 -34V-60Q0 -70 26 -60V-34Q0 -26 -26 -34Z','#8b2f6b')+p('M-26 -42Q0 -34 26 -42V-34Q0 -26 -26 -34Z',Y,2)
- +[-14,14].map(x=>c(x,4,6.5,W,2)+c(x+1,5,3.6,K)+l(`M${x-9} -9q9 -7 18 0`,3)).join('')+l('M0 8q7 9 -3 11',2)+n('M-29 18q6 -5 11 0q-5 6 -11 0zM18 18q6 -5 11 0q-5 6 -11 0z',R,.45)
- +(m=='o'?`<ellipse cx="0" cy="35" rx="7" ry="8" fill="#5a1422" stroke="${K}" stroke-width="2"/>`:p('M-13 30q13 7 26 0q-3 13 -13 13t-13 -13z',W,2.5))+c(-39,34,5,Y,2)+c(39,34,5,Y,2);
-// Nando, o sobrinho
-const nando=(m='s',cor='#1f9e8f')=>p('M-62 150Q-62 92 -28 76H28Q62 92 62 150Z',cor)+n('M-61 118Q0 130 61 118V134Q0 146 -62 134Z',W)+l('M-61 118Q0 130 61 118M-62 134Q0 146 62 134',2)+p('M-12 46v32q12 12 24 0v-32z','#7a4a30')
- +c(-40,10,8,'#9a6040',3)+c(40,10,8,'#7a4a30',3)+p('M-39 -14V12Q-34 54 0 56Q34 54 39 12V-14Q20 -40 -20 -36Z','#9a6040')+n('M39 -14V12Q34 54 0 56Q28 36 26 -26Z','#7a4a30')
- +p('M-44 -2Q-54 -34 -36 -40Q-36 -62 -14 -58Q0 -74 16 -60Q38 -66 38 -42Q54 -30 44 -2L36 -16Q20 -12 14 -24Q0 -10 -12 -22Q-22 -10 -36 -16Z','#2b1a3a')
- +[-16,16].map(x=>c(x,8,m=='o'?11:9,W,2.5)+c(x,9,5,K)+c(x-2,7,1.6,W)+l(`M${x-10} ${m=='o'?-12:-7}q10 -6 20 0`,3.5)).join('')+l('M-2 16q5 5 6 0',2)
- +(m=='o'?`<ellipse cx="0" cy="38" rx="9" ry="10" fill="#5a1422" stroke="${K}" stroke-width="2.5"/>`:m=='f'?l('M-10 38q10 -5 20 0'):p('M-14 32q14 6 28 0q-3 14 -14 14t-14 -14z',W,2.5));
-const luz=(x,y,a,b,d,e)=>n(`M${x} ${y}L${a} ${b}L${d} ${e}Z`,'#fff4a8',.75);
-const pipoca=(x,y,s)=>g(x,y,s,rep(9,i=>c(-24+(i%5)*12,-34-(i>4?10:0)+(i%2)*4,9,W,2.5))+p('M-32 -30H32L24 40H-24Z',W)+n('M-20 -30h13l2 70h-10zM7 -30h13l-5 70h-10z',R)+l('M-32 -30H32L24 40H-24Z'));
-const poltronas=(y,f=R)=>rep(5,i=>p(`M${i*80-14} ${y+60}V${y+14}Q${i*80-12} ${y-6} ${i*80+26} ${y-6}T${i*80+62} ${y+14}V${y+60}Z`,f)+n(`M${i*80+46} ${y}Q${i*80+62} ${y+4} ${i*80+62} ${y+14}V${y+60}h-14z`,K,.25));
-const pred=(y,f,o)=>rep(8,i=>{const h=60+(i*47%80);return r(i*48-8,y-h,46,h+4,f,2.5)+rep(6,j=>r(i*48+2+(j%2)*18,y-h+12+Math.floor(j/2)*18,9,10,(i+j)%3?o:K))});
-const S=(h,b,a)=>`<svg viewBox="0 0 360 ${h}" role="group" aria-label="${a}">${b}</svg>`;
+const K='#0c0c11',W='#f5efe2',V='#ff4a2b';let u=0;
+const n=(d,f,o=1)=>`<path d="${d}" fill="${f}" opacity="${o}"/>`;
+const l=(d,s=W,w=2,o=1)=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${o}"/>`;
+const c=(x,y,r,f,o=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" opacity="${o}"/>`;
+const r=(x,y,w,h,f,o=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" opacity="${o}"/>`;
+const g=(x,y,s,b)=>`<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`;
+const rep=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
+const rnd=i=>{const v=Math.sin(i*127.1+11)*43758.5;return v-Math.floor(v)};
+const lin=(a,b,x=0,y=1)=>{const i='g'+u++;return [`<linearGradient id="${i}" x2="${x}" y2="${y}"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`,`url(#${i})`]};
+const fundo=(a,b,h)=>{const [d,f]=lin(a,b);return d+r(0,0,360,h,f)};
+const luz=(x,y,R,f,o=.7)=>{const i='g'+u++;return `<radialGradient id="${i}"><stop stop-color="${f}" stop-opacity="${o}"/><stop offset="1" stop-color="${f}" stop-opacity="0"/></radialGradient>`+c(x,y,R,`url(#${i})`)};
+// retícula que cresce de cima para baixo
+const ret=(y,h,f,o=.5)=>`<g fill="${f}" opacity="${o}">`+rep(Math.ceil(h/9),j=>rep(41,i=>`<circle cx="${i*9+(j%2)*4.5}" cy="${y+j*9}" r="${(4.4*j*9/h).toFixed(1)}"/>`))+'</g>';
+const est=(k,h)=>rep(k,i=>c((rnd(i)*360).toFixed(0),(rnd(i+90)*h).toFixed(0),(.5+rnd(i+7)*1.1).toFixed(1),W,.85));
+const cid=(y,f,q,s,jan)=>{let x=-4,o='',i=0;while(x<364){const w=16+rnd(q+i)*26,h=s*(.35+rnd(q+i+40)*.65);o+=r(x.toFixed(1),(y-h).toFixed(1),w.toFixed(1),h+90,f);if(i%4==1)o+=r((x+w/2).toFixed(1),(y-h-16).toFixed(1),1.6,18,f);if(jan)o+=rep(Math.floor(h/11),j=>rep(Math.floor(w/8),m=>rnd(q+i*31+j*7+m*3)>.62?r((x+4+m*8).toFixed(1),(y-h+7+j*11).toFixed(1),3,4.5,jan):''));x+=w+1;i++}return o};
+const planeta=(x,y,R,a,b,m)=>{const [d,f]=lin(a,b,1,1),i='c'+u++;return d+`<clipPath id="${i}"><circle cx="${x}" cy="${y}" r="${R}"/></clipPath>`+luz(x,y,R*1.5,a,.45)+c(x,y,R,f)+`<g clip-path="url(#${i})">`+rep(6,k=>l(`M${x-R} ${y-R*.8+k*R*.32}q${R*.6} ${(rnd(k+m)-.5)*R*.5} ${R} 0t${R} 0`,k%2?W:K,R*.07,.16))+rep(5,k=>c(x-R*.7+rnd(k+m*3)*R*1.4,y-R*.7+rnd(k+m*5)*R*1.4,R*(.07+rnd(k+m)*.1),K,.28))+c(x+R*.55,y+R*.5,R*1.05,K,.0)+'</g>'};
+// emblemas originais, centro 0,0 e raio 40
+const aro=f=>`<circle r="40" fill="${K}" stroke="${f}" stroke-width="3.5"/>`;
+const E=[
+ ['#ffb23e',f=>rep(9,i=>{const a=Math.PI*(1+(i+.0)/8);return l(`M${(19*Math.cos(a)).toFixed(1)} ${(8+19*Math.sin(a)).toFixed(1)}L${(28*Math.cos(a)).toFixed(1)} ${(8+28*Math.sin(a)).toFixed(1)}`,f,3)})+n('M-14 8A14 14 0 0 1 14 8Z',f)+l('M-28 14H28M-18 21H18',f,3)],
+ ['#4fa3ff',f=>rep(4,i=>l(`M${-6-i*5} 22Q${-9-i*6} -${2+i*7} 0 -${6+i*6}T${6+i*5} ${20-i*3}`,f,2.8))+l('M0 2V24',f,2.8)],
+ ['#ff4a2b',f=>n('M-26 24V-2H-16V-14H-6V24ZM26 24V-8H17V-22H7V24Z',f)+l('M3 -30L-3 -12L3 4L-3 30',f,3)],
+ ['#ff9a4a',f=>c(0,0,24,f)+c(6,-4,21,K)+l('M-31 6h-4M-26 19l-4 3M-14 28l-2 4',f,3)],
+ ['#b18cff',f=>rep(4,i=>l(`M${-24+i*6} 26V${-10+i*5}Q${-24+i*6} ${-28+i*8} 0 ${-28+i*8}T${24-i*6} ${-10+i*5}V26`,f,2.6))],
+ ['#58d5ee',f=>`<circle cx="-11" r="17" fill="none" stroke="${f}" stroke-width="3"/><circle cx="11" r="17" fill="none" stroke="${f}" stroke-width="3"/>`+n('M0 -13A17 17 0 0 1 0 13A17 17 0 0 1 0 -13Z',f)]];
+const em=(i,x,y,s)=>g(x,y,s,aro(E[i][0])+E[i][1](E[i][0]));
+// personagens originais: base dos pés em 0,0
+const aurora=g(0,0,1,n('M-34 4L-24 -88Q-22 -112 0 -114Q22 -112 24 -88L36 4Q0 -8 -34 4Z','#4a2a22')+n('M4 -112Q22 -110 24 -88L36 4Q24 0 14 0Z','#2c1518')+l('M-24 -88L-34 2M24 -88L36 2','#ffe2a0',2.2)+l('M0 -108V-4','#1d0e12',1.6)
+ +n('M-22 -100L-14 -110L30 -50L24 -44Z','#1d0e12')+[[-14,-97],[-3,-83],[8,-68],[18,-55]].map(a=>luz(a[0],a[1],11,'#ffe08a',.9)+`<rect x="${a[0]-3}" y="${a[1]-6}" width="6" height="12" rx="2.5" fill="#fff3c4"/>`).join('')
+ +n('M-22 -100Q-40 -96 -48 -124L-60 -150L-51 -154L-36 -126Q-28 -112 -14 -112Z','#4a2a22')+l('M-60 -150L-48 -124Q-40 -98 -24 -98','#ffe2a0',2)+luz(-57,-166,34,'#fff0b0',1)+`<rect x="-63" y="-178" width="13" height="23" rx="5" fill="#fff9e0"/>`+r(-61,-183,9,5,'#6b4a2a')+c(-56,-153,5.5,'#8a5a40')
+ +n('M-16 -112Q0 -96 16 -112L20 -120Q0 -108 -20 -120Z','#6b3d2c')+n('M-7 -124h14v14q-7 6 -14 0z','#5d3626')+n('M-13 -146Q-14 -122 0 -118Q14 -122 13 -146Z','#8a5a40')+n('M2 -148Q14 -148 13 -136Q12 -122 0 -118Q8 -130 2 -148Z','#4d2c22')+l('M-9 -139h6M3 -139h6','#2a1512',1.8)+l('M-4 -126q4 -2 8 0','#2a1512',1.5)+n('M-15 -138Q-19 -160 0 -161Q19 -160 15 -138Q12 -151 0 -152Q-12 -151 -15 -138Z','#d9cdbd')+c(9,-162,7,'#d9cdbd')+l('M-15 -140Q-18 -160 0 -161','#fff6d8',1.8));
+const vestido=rep(9,i=>{const x=-52+i*13,a=-15+i*3.8;return n(`M${a} -118L${x} 6h14L${a+4.6} -118Z`,i%2?'#cfc7b5':'#f0eadc')+rep(7,j=>{const t=.2+j*.115;return (i+j)%3?r((a+(x-a)*t+1.5).toFixed(1),(-118+124*t).toFixed(1),(3+t*7).toFixed(1),3.4,(i*5+j)%7==1?'#c3281a':'#15151b'):''})});
+const arq=vestido+n('M18 -118L66 6H30L6 -118Z',K,.35)+n('M-20 -160Q0 -170 20 -160L17 -116Q0 -110 -17 -116Z','#e6dfcf')+n('M6 -166L20 -160L17 -116L6 -113Z','#a8a08f')+n('M-20 -160L-34 -176L-12 -170L0 -156L12 -170L34 -176L20 -160L0 -140Z','#f7f2e6')+n('M-20 -158Q-40 -140 -46 -106L-39 -102Q-30 -126 -15 -138Z','#cfc7b5')+n('M20 -158Q42 -150 40 -122L18 -108L14 -116L30 -128Q28 -140 16 -142Z','#a8a08f')
+ +[-3,0,3,6].map(i=>l(`M-43 -104l${i-3} 24`,'#0a0a0f',3)).join('')+n('M-48 -110l11 5l-2 12h-11z','#0a0a0f')+n('M20 -118l-10 -2l-8 10l10 6z','#0a0a0f')+l('M6 -112L-22 -126','#c3281a',3)
+ +n('M-6 -178h12v18q-6 5 -12 0z','#b8a18c')+n('M-13 -206Q-14 -178 0 -172Q14 -178 13 -206Z','#dcc7b2')+n('M3 -206H13Q14 -178 0 -172Q8 -186 3 -206Z','#93806f')+l('M-9 -197l6 2M9 -197l-6 2','#1a1518',2)+l('M-4 -182h8','#5a1c1c',2)+n('M-15 -196Q-18 -222 0 -222Q18 -222 15 -196Q8 -211 0 -211Q-8 -211 -15 -196Z','#e9e6e2')+n('M-9 -218Q-14 -240 2 -242Q16 -238 9 -218Z','#e9e6e2')+n('M3 -242Q16 -238 9 -218H4Z','#9b98a0')+l('M-16 -238L20 -224','#c3281a',2.4);
+const dom=(a,b,x,ol)=>n('M-40 60V-46Q-38 -66 -12 -70H12Q38 -66 40 -46V60Z',a)+n('M-10 -70L0 60L10 -70Z',b)+n('M-12 -72L-22 -40L0 0L-2 -56ZM12 -72L22 -40L0 0L2 -56Z',x)+rep(9,i=>{const X=(i%2?1:-1)*(20+rnd(i)*14),y=-36+i*10;return n(`M${X.toFixed(0)} ${y}l9 -7l4 12l-11 5z`,x,.55)})+n('M-9 -63L0 -57L9 -63V-51L0 -57L-9 -51Z',ol)+n('M-7 -84h14v14q-7 6 -14 0z',b)+n('M-16 -114Q-17 -84 0 -77Q17 -84 16 -114Z',b)+n('M-18 -104Q-20 -130 2 -130Q22 -128 18 -104Q12 -118 -4 -117Q-14 -116 -18 -104Z',a)+l('M-12 -104l8 2M12 -104l-8 2',a,2.4)+c(-7,-99,1.8,ol)+c(7,-99,1.8,ol)+l('M-7 -87Q2 -83 9 -91',a,2)+l('M-6 -91.5h12',a,2);
+const reverso=()=>{const i='k'+u++;return `<clipPath id="${i}a"><path d="M0 0H188L168 70L183 112L164 168L181 208L170 264H0Z"/></clipPath><clipPath id="${i}b"><path d="M212 0H360V264H190L206 208L186 168L210 112L190 70Z"/></clipPath><g clip-path="url(#${i}a)">${g(142,196,1.32,dom('#0d0a12','#c98f70','#54404e','#ffb469'))}</g><g clip-path="url(#${i}b)">${g(238,210,1.32,dom('#ffe0c0','#5a1a1c','#fff6e6','#ff4a2b'))}</g>`};
+const brasa=n('M-26 0L-30 -62H30L26 0H6L0 -36L-6 0Z','#1d1216')+n('M-50 -118Q-46 -138 0 -140Q46 -138 50 -118L32 -56H-32Z','#3a2320')+n('M10 -140Q46 -138 50 -118L32 -56H14Z','#1c1013')+n('M-20 -132L-24 -20H24L20 -132L10 -134V-118H-10V-134Z','#6d5542')+n('M8 -118H10V-134L20 -132L24 -20H10Z','#3f2f27')
+ +[-1,1].map(d=>g(0,0,1,`<g transform="scale(${d} 1)">`+n('M42 -130Q62 -124 62 -96L58 -84L40 -88Z','#8a5236')+n('M62 -98L70 -72L64 -44L50 -34L38 -46L40 -88Z','#17141a')+l('M46 -84L54 -72L47 -62L56 -50L48 -40M54 -72L64 -70M56 -50L64 -52M47 -62L41 -60','#ff7a2e',2.4)+l('M46 -84L54 -72L47 -62L56 -50','#ffe0a0',1)+'</g>')).join('')
+ +l('M-54 -40L-92 -76M-50 -36L-84 -86','#0d0b10',4.5)+luz(-92,-86,32,'#ff9a3a',1)+n('M-104 -84L-96 -98L-82 -94L-80 -80L-92 -72Z','#ffb45a')+n('M-98 -88L-92 -94L-85 -88L-91 -80Z','#fff0c0')
+ +n('M-10 -154h20v20h-20z','#7a4630')+n('M-16 -178Q-17 -146 0 -140Q17 -146 16 -178Q12 -190 0 -190T-16 -178Z','#9a5e40')+n('M2 -190Q12 -190 16 -178Q17 -146 0 -140Q10 -160 2 -190Z','#5b3324')+n('M-16 -168Q-18 -138 0 -128Q18 -138 16 -168Q10 -158 0 -160T-16 -168Z','#1a1013')+l('M-11 -175l7 2M11 -175l-7 2','#1a1013',2.6)+l('M-50 -118Q-46 -138 -12 -140M-16 -172Q-16 -188 0 -190M50 -118Q46 -138 12 -140','#ffc48a',2);
+const lia=n('M-13 0L-12 -34H-2L-3 0ZM4 0L3 -34H13L15 0Z','#15101f')+n('M-15 -96Q0 -104 15 -96L28 -28Q0 -20 -28 -28Z','#d9b13a')+[['M-15 -96L0 -101V-74L-19 -72Z','#e0633a'],['M0 -101L15 -96L19 -74L0 -74Z','#3d8fa8'],['M-19 -72L-4 -74L-6 -48L-24 -46Z','#4b5fc0'],['M-4 -74L19 -74L23 -50L-6 -48Z','#d9b13a'],['M-24 -46L2 -48L3 -24Q-14 -23 -28 -28Z','#a8406e'],['M2 -48L23 -50L28 -28Q16 -24 3 -24Z','#5a9a6a']].map(a=>`<path d="${a[0]}" fill="${a[1]}" stroke="#15101f" stroke-width="1.6"/>`).join('')+n('M4 -100L15 -96L28 -28Q18 -24 10 -24Z','#15101f',.35)+l('M-14 -96L20 -52','#2b1a14',4)+n('M12 -58h20v18h-20z','#5b3420')+n('M12 -58h20l-10 9z','#7d4c30')
+ +n('M-15 -95Q-32 -80 -30 -56L-23 -56Q-24 -74 -13 -82Z','#e0633a')+c(-27,-53,4,'#8a5638')+`<circle cx="-28" cy="-43" r="8" fill="none" stroke="#ffe28a" stroke-width="2"/>`+l('M-34 -38l-5 13l4 1M-28 -35v15h4M-22 -38l5 12l-4 2','#ffe28a',2)
+ +n('M-17 -98Q-22 -128 0 -132Q22 -128 17 -98Q0 -90 -17 -98Z','#e0633a')+n('M4 -131Q22 -128 17 -98L8 -95Z','#8f3a28')+n('M-10 -102Q-13 -122 0 -123Q13 -122 10 -102Q0 -95 -10 -102Z','#8a5638')+n('M-10 -110Q-11 -123 0 -123Q11 -123 10 -110Q4 -118 -10 -110Z','#1d1220')+l('M-7 -109h4M3 -109h4','#1d1220',1.8)+l('M-3 -101h6','#1d1220',1.4);
+const mares=[-1,1].map(d=>`<g transform="scale(${d} 1)">`+luz(66,-120,44,'#4fe8e0',.6)+`<rect x="46" y="-168" width="40" height="96" rx="17" fill="#0c3a44" stroke="#b9945a" stroke-width="4"/>`+n('M49 -128Q58 -142 67 -128T83 -130V-90Q80 -76 66 -76T49 -90Z','#35d0cc')+l('M49 -128Q58 -142 67 -128T83 -130','#e6fffb',2.4)+l('M55 -158v26','#c8fff8',2.5,.7)+'</g>').join('')+n('M-46 10L-38 -92Q-34 -128 0 -130Q34 -128 38 -92L46 10Z','#24323a')+n('M4 -130Q34 -128 38 -92L46 10H12Z','#10191f')+l('M-32 -72H32M-36 -34H36','#b9945a',4)+l('M-24 -110L20 -40M24 -110L-20 -40','#0b1216',2.5)
+ +[-1,1].map(d=>`<g transform="scale(${d} 1)">`+n('M30 -122Q58 -118 56 -84L62 -30L50 -26L34 -84Z','#1a262d')+[[34,-126,9],[46,-120,7],[53,-108,6],[40,-134,5]].map(a=>c(...a,'#e2725f')+c(a[0]-1.5,a[1]-1.5,a[2]*.45,'#ffb09a')).join('')+l('M44 -128l4 -17M48 -138l8 -7M38 -134l-2 -13','#e2725f',3.5)+l('M54 -28l-4 16M58 -28l0 17M62 -30l5 15','#d9c79a',3)+'</g>').join('')
+ +c(6,-160,37,'#e9c9a4')+n('M6 -197A37 37 0 0 1 30 -132Q36 -168 6 -197Z','#96705a')+rep(9,k=>{const a=-2.7+k*.36;return l(`M${(6+15*Math.cos(a)).toFixed(1)} ${(-164+15*Math.sin(a)).toFixed(1)}Q${(6+27*Math.cos(a+.22)).toFixed(1)} ${(-162+27*Math.sin(a+.22)).toFixed(1)} ${(6+36*Math.cos(a+.1)).toFixed(1)} ${(-160+36*Math.sin(a+.1)).toFixed(1)}`,'#b0563f',4)})+l('M10 -166a4 4 0 1 0 -7 4a9 9 0 0 0 15 -5a13 13 0 0 0 -24 -7','#7a3d30',2.4)+c(-8,-144,19,'#b9945a')+c(-8,-144,15,'#0a2a33')+luz(-8,-144,20,'#6ff0ff',.7)+rep(8,k=>c((-8+17*Math.cos(k*.785)).toFixed(1),(-144+17*Math.sin(k*.785)).toFixed(1),1.5,'#4a3520'))+n('M-15 -147l5 1v2l-5 -1zM0 -147l-5 1v2l5 -1z',W)+l('M-18 -152q4 -5 9 -5',W,2,.7);
+const radio=(x,y,w,h,i)=>`<g transform="translate(${x} ${y}) rotate(${((rnd(i)-.5)*9).toFixed(1)})">`+`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="4" fill="${['#2a1512','#3b1d15','#1c1014'][i%3]}" stroke="#0a0709" stroke-width="2"/>`+l(`M${-w/2+3} ${-h/2+2}H${w/2-3}`,'#c96a3a',1.4,.8)+rep(4,k=>r(-w/2+5,-h/2+6+k*(h-10)/4,w*.36,1.6,'#0a0709'))+luz(w*.22,0,h*.55,'#ffb03a',.75)+c(w*.22,0,h*.24,i%4==0?'#ff5a2b':'#ffd27a')+l(`M${w*.22} 0l${(rnd(i+4)*4-2).toFixed(1)} ${-h*.2}`,'#3b1d15',1.4)+'</g>';
+const coro=()=>{const P=[];[[298,[-42,42],38],[320,[-62,-20,20,62],38],[344,[-62,-22,22,62],40],[368,[-40,0,40],40],[390,[-134,-96,-56,-18,20,58,96,134],38],[414,[-150,-110,-70,-30,10,50,90,130],40],[440,[-160,-120,-80,-40,0,40,80,120,160],40]].forEach(([y,X,w])=>X.forEach(x=>P.push([180+x*.92,y,w,25])));
+ return l('M130 292L112 250M230 292L250 246M164 288L158 256M200 288L206 262','#1c1014',3)+[[112,250],[250,246],[158,256],[206,262]].map(a=>c(...a,3,'#ff5a2b')).join('')+r(118,296,124,90,'#0a0709')+n('M40 460V400Q60 376 118 374H242Q300 376 320 400V460Z','#0a0709')+l('M60 392Q80 340 124 350M300 392Q284 336 238 350M90 440Q120 400 170 430T290 420','#0a0709',5)+P.map((a,i)=>radio(...a,i)).join('')+luz(150,334,40,'#ff5a2b',.9)+luz(210,334,40,'#ff5a2b',.9)+[150,210].map(x=>c(x,334,13,'#0a0709')+c(x,334,9.5,'#ff5a2b')+c(x,334,4.5,'#fff0c8')).join('')+rep(9,i=>r(148+i*7.6,364-(i%3)*3,4,8+(i%3)*6,'#ffd27a'))};
+const S=(h,b,a)=>`<svg viewBox="0 0 360 ${h}" role="img" aria-label="${a}">${b}</svg>`;
+const cena=[
+ S(260,fundo('#3a1230','#ff8a2e',260)+est(26,90)+luz(180,196,190,'#ffd873',.95)+rep(15,i=>{const a=Math.PI*(1+i/14);return n(`M180 200L${(180+330*Math.cos(a-.035)).toFixed(0)} ${(200+330*Math.sin(a-.035)).toFixed(0)}L${(180+330*Math.cos(a+.035)).toFixed(0)} ${(200+330*Math.sin(a+.035)).toFixed(0)}Z`,'#ffe6a0',.22)})+c(180,196,58,'#fff0bd')+n('M0 200L40 176L78 192L120 160L160 196L214 170L262 194L304 158L360 190V260H0Z','#6b1d3a')+n('M0 226L60 200L118 222L176 204L240 230L300 206L360 222V260H0Z',K)+g(188,234,1,aurora)+em(0,42,42,.72),'Aurora Vidal ergue um frasco de luz diante do amanhecer, com o emblema do prólogo.'),
+ S(260,fundo('#0b1c38','#1d4f8f',260)+ret(90,170,K,.55)+n('M130 0L230 0L330 260H60Z','#bfe0ff',.16)+g(128,152,.94,`<g transform="rotate(-8)">`+r(-92,-84,190,176,K,.5)+r(-98,-92,190,176,'#d8c79b')+r(-98,-92,190,176,'#7d6a3e',.12)+r(-86,-80,166,152,W)+r(-76,-68,54,62,'#23262f')+l('M-49 -58v0',W,1)+rep(5,i=>l(`M${-54-i*3} -14Q${-60-i*4} ${-34-i*4} -49 ${-38-i*4}T${-44+i*3} ${-16-i*2}`,'#8fc4ff',2))+rep(4,i=>r(-12,-66+i*16,[80,62,74,46][i],8,i%2?K:'#a9a496'))+rep(4,i=>r(-76,10+i*14,[148,120,140,92][i],7,i==1?K:'#b9b4a6'))+`<g transform="translate(34 46) rotate(-12)"><rect x="-44" y="-15" width="88" height="30" fill="none" stroke="#c3281a" stroke-width="3.5"/><text y="7" text-anchor="middle" font-size="18" fill="#c3281a">ARQUIVO 1</text></g></g>`)+luz(282,110,110,'#dff0ff',.45)+g(284,262,1.02,arq)+em(1,42,42,.72),'A Arquivista, com vestido de documentos, ao lado de um dossiê riscado.'),
+ S(260,fundo('#1a0d1c','#8f1e1a',260)+luz(180,190,190,'#ff5a30',.75)+ret(60,140,K,.4)+cid(196,'#4d1420',3,120)+cid(226,'#1c0b14',50,120,'#ffb469')+reverso()+n('M188 -4L168 70L190 112L164 168L186 208L170 264H190L206 206L186 166L210 110L190 70L212 -4Z','#fff1d6')+n('M186 -4L170 70L176 112L164 168L176 208L170 264H176L188 206L176 166L190 110L178 70L200 -4Z',V,.9)+em(2,42,42,.72),'Dom Reverso e seu reflexo, separados por uma rachadura de luz sobre a cidade.'),
+ S(300,fundo('#08080d','#43190f',300)+est(60,220)+luz(180,136,190,'#ff8a3a',.85)+rep(24,i=>{const a=i*Math.PI/12,q=130+rnd(i)*110;return n(`M${(180+80*Math.cos(a-.04)).toFixed(0)} ${(136+80*Math.sin(a-.04)).toFixed(0)}L${(180+q*Math.cos(a)).toFixed(0)} ${(136+q*Math.sin(a)).toFixed(0)}L${(180+80*Math.cos(a+.04)).toFixed(0)} ${(136+80*Math.sin(a+.04)).toFixed(0)}Z`,'#ffd29a',.5)})+c(180,136,88,'#fff0d0')+c(184,134,84,K)+rep(16,i=>{const x=rnd(i+3)*360,y=232+rnd(i+5)*50,z=5+rnd(i)*15;return n(`M${x.toFixed(0)} ${y.toFixed(0)}l${z} ${-z*.8}l${z} ${z*.5}l${-z*.3} ${z}l${-z*1.3} ${z*.3}Z`,i%3?'#1a0f12':'#7a3320')})+g(180,304,1.12,brasa)+em(3,42,42,.72),'Inácio Brasa segura uma rocha em brasa diante de um eclipse.'),
+ S(280,fundo('#130b2e','#4a2c96',280)+est(50,260)+luz(180,150,150,'#e3d0ff',.9)+rep(6,i=>{const w=150-i*24,t=-6+i*22,b=290-i*20,f=['#1b1040','#3b2280','#6b3fd0','#b06bff','#ff9ad0','#fff3dc'][i];return n(`M${180-w} ${b}V${t+w*.75}Q${180-w} ${t} 180 ${t}T${180+w} ${t+w*.75}V${b}Z`,f)+l(`M${180-w} ${b}V${t+w*.75}Q${180-w} ${t} 180 ${t}T${180+w} ${t+w*.75}V${b}`,W,1.6,.5)})+n('M60 280L156 186H204L300 280Z','#fff3dc',.28)+n('M170 262L120 280H240L198 262Z',K,.35)+g(182,266,1.12,lia)+em(4,42,42,.72),'Lia Umbral, com capa de retalhos e chaves, diante de portais em arco.'),
+ S(300,fundo('#04121f','#0b5f7d',300)+est(40,140)+luz(180,110,170,'#c4f1ff',.85)+planeta(84,104,84,'#e58a63','#3a1524',2)+planeta(276,112,84,'#3f86d8','#0a1a44',9)+luz(180,108,70,'#ffffff',.95)+l('M180 20L172 62L186 90L174 122L188 152L178 204',W,3)+g(180,290,1.08,mares)+ret(170,130,K,.4)+cid(300,K,21,86,'#ffc59a')+em(5,42,42,.72),'O Colecionador de Marés entre dois planetas prestes a colidir.')];
 const $=i=>document.getElementById(i);
-$('capa').innerHTML=S(500,r(0,0,360,500,B)+raios(180,300,'#3a62f0')+dots(0,240,360,260,K,.3)+luz(196,424,-60,150,60,-40)+st(180,82,'O QUE EU VEJO',43,Y,-3)+st(180,142,'PRIMEIRO?!',56,W,-3)+`<g transform="rotate(-2 180 172)">${r(26,156,308,32,R,3)}${tx(180,178,['Guia em quadrinhos da maratona Marvel'],16,W)}</g>`
- +g(262,362,1,zeze())+g(92,374,.95,nando('o'))+g(-6,96,1,p('M206 346L250 316L262 332L218 362Z','#4a4a6a')+p('M196 340L212 330L224 356L206 366Z',Y)+c(246,338,13,'#c98555',3))+poltronas(462)+pipoca(176,462,.9)+bal(98,206,['São quantos','filmes, tia?!'],92,300)+bal(262,204,['Calma. Eu','ilumino o','caminho.'],262,276),'Capa: Nando, assustado com tantos filmes, e a tia Zezé, lanterninha de cinema.');
-$('quando').innerHTML=S(250,r(0,0,360,250,Y)+dots(0,0,360,250,R,.3)+p('M118 40H336V222H118Z',W)+p('M118 40H336V78H118Z',R)+tx(227,66,['Noites de maratona'],18,W)+rep(28,i=>{const x=130+(i%7)*29,y=90+Math.floor(i/7)*31,f=i%7>4;return r(x,y,23,24,f?Y:'#e6e9f7',2)+(f?p(`M${x+8} ${y+6}L${x+17} ${y+12}L${x+8} ${y+18}Z`,R,1.5):'')})+g(60,152,.72,nando())+bal(76,10,['Fim de semana','é filme!'],60,98),'Nando ao lado de um calendário com os fins de semana marcados para filme.');
+$('capa').innerHTML=S(520,fundo('#0c0c11','#7a1710',520)+est(50,240)+luz(180,330,250,'#ff6a35',.9)+rep(20,i=>{const a=Math.PI*(1+(i+.5)/20);return n(`M180 392L${(180+520*Math.cos(a-.03)).toFixed(0)} ${(392+520*Math.sin(a-.03)).toFixed(0)}L${(180+520*Math.cos(a+.03)).toFixed(0)} ${(392+520*Math.sin(a+.03)).toFixed(0)}Z`,'#ffb070',.13)})+ret(250,270,K,.45)
+ +cid(420,'#5a1512',70,120)+coro()+cid(480,'#240a0d',8,80,'#ffb469')+n('M110 520L174 444H186L250 520Z','#ffe2b0')+n('M110 520L174 444H177L138 520Z','#fff6e0',.8)+rep(4,i=>r(179-i*.6,452+i*18,2+i*1.4,8+i*2,'#7a1710'))+n('M0 520V476L110 520ZM360 520V476L250 520Z',K)
+ +`<text x="180" y="104" font-size="84" textLength="316" lengthAdjust="spacingAndGlyphs" text-anchor="middle" fill="${W}">MARATONA</text><text x="180" y="146" font-size="28" textLength="316" lengthAdjust="spacingAndGlyphs" text-anchor="middle" fill="#ffb070">O QUE VER, EM QUE ORDEM E QUANDO</text>`
+ +rep(6,i=>em(i,38+i*56.8,206,.56))+l('M61 206h11M118 206h11M175 206h11M231 206h11M288 206h11',W,2,.6),'Capa: Maratona. O vilão Coro, feito de rádios antigos, surge atrás da cidade, sob seis emblemas ligados por uma linha.');
+$('emb').innerHTML=S(188,r(0,0,360,188,'#1b1b24')+['Prólogo','Agentes','Família','Batalha','Mundos','Destino'].map((t,i)=>{const x=62+(i%3)*118,y=44+Math.floor(i/3)*92;return em(i,x,y,.72)+`<text x="${x}" y="${y+46}" text-anchor="middle" font-size="14" fill="${W}">${t}</text>`}).join(''),'Os seis emblemas das fases.');
+$('quando').innerHTML=S(150,r(0,0,360,150,'#1b1b24')+['S','T','Q','Q','S','S','D'].map((d,i)=>`<text x="${48+i*44}" y="26" text-anchor="middle" font-size="14" fill="${i>4?V:W}">${d}</text>`).join('')+rep(21,i=>{const x=30+(i%7)*44,y=36+Math.floor(i/7)*36,f=i%7>4;return r(x,y,36,28,f?V:'#33333f')+(f?n(`M${x+13} ${y+7}L${x+25} ${y+14}L${x+13} ${y+21}Z`,W):'')}),'Calendário com sábados e domingos marcados para filme.');
 // título, detalhe, marcas: r rápida, e essencial, s S.H.I.E.L.D.; aviso adulto = a
 const C=[
 ['Prólogo: antes da série','A série começa logo depois do primeiro Vingadores. Veja estes antes.',
- S(270,r(0,0,360,270,'#5b2a86')+dots(0,0,360,270,K,.3)+p('M150 26H342V150H150Z',W,4)+tx(246,84,['Primeiro, os heróis.','Depois, os agentes.'],17)+luz(112,152,150,30,150,150)+g(68,190,.85,zeze())+p('M88 164L116 146L124 158L96 176Z','#4a4a6a')+poltronas(232),'Zezé projeta uma frase na tela do cinema.'),[
+ cena[0],[
  ['Capitão América: O Primeiro Vingador','Filme, 2011. Onde tudo começa, nos anos 1940.','e'],['Homem de Ferro','Filme, 2008. Abre o universo no presente.','e'],['Homem de Ferro 2','Filme, 2010. Apresenta melhor a S.H.I.E.L.D.','' ],['O Incrível Hulk','Filme, 2008. Alguns personagens voltam bem mais tarde.',''],['Thor','Filme, 2011. Entram os outros mundos e Loki.','e'],['Os Vingadores','Filme, 2012. A equipe se reúne. É a porta de entrada da série.','e']]],
 ['1. Entram os agentes','Aqui a série e os filmes se cruzam. Respeite os cortes de episódio: um filme muda o rumo da primeira temporada.',
- S(270,r(0,0,360,270,'#f28c28')+raios(180,160,'#ffa94d')+r(0,214,360,56,'#7a4a30',3)+rep(4,i=>p(`M${20+i*8} ${206-i*14}h84v14h-84z`,i%2?W:'#d8c38a'))+g(258,162,.9,nando())+p('M214 220L236 236L300 236L306 214L326 270H196Z','#c9a56a')+p('M206 108Q256 84 312 108L306 118Q256 100 212 118ZM224 100Q228 62 258 64Q290 62 292 100Q258 90 224 100Z','#c9a56a')+c(176,170,28,'#cfe8ff',5)+l('M196 190L216 214',8)+bal(100,16,['Agente Nando,','ao seu dispor!'],214,150),'Nando brinca de detetive com chapéu e lupa, ao lado de uma pilha de pastas.'),[
+ cena[1],[
  ['Homem de Ferro 3','Filme, 2013. As consequências da batalha.',''],['Agents of S.H.I.E.L.D. T1, episódios 1 a 7','Série, 2013. Conheça a equipe.','s'],['Thor: O Mundo Sombrio','Filme, 2013. O episódio 8 comenta este filme.',''],['Agents of S.H.I.E.L.D. T1, episódios 8 a 16','Série, 2013 e 2014. Pare no 16!','s'],['Capitão América 2: O Soldado Invernal','Filme, 2014. Veja antes do episódio 17.','e'],['Agents of S.H.I.E.L.D. T1, episódios 17 a 22','Série, 2014. Agora tudo faz sentido.','s'],['Guardiões da Galáxia','Filme, 2014. O lado espacial da história.','e'],['Guardiões da Galáxia Vol. 2','Filme, 2017. Passa-se no mesmo ano do primeiro.','']]],
 ['2. A família cresce','Mais heróis, mais conflitos e as séries urbanas, que são para adultos.',
- S(270,r(0,0,360,270,'#1b2a7a')+c(300,58,30,Y,3)+pred(190,'#3b4fb8',Y)+r(0,190,360,80,'#e5383b',3)+dots(0,190,360,80,K,.3)+g(250,190,.8,zeze('o'))+g(88,196,.78,nando('f'))+bal(98,14,['Posso ver','todas agora?'],88,140)+bal(256,14,['As urbanas, só','quando crescer!'],252,122),'Zezé e Nando num terraço, com a cidade à noite ao fundo.'),[
+ cena[2],[
  ['Agente Carter, T1 e T2','Série, 2015 e 2016. Volta aos anos 1940, de onde vem a agência.',''],['Agents of S.H.I.E.L.D. T2, episódios 1 a 19','Série, 2014 e 2015. A equipe se reconstrói.','s'],['Vingadores: Era de Ultron','Filme, 2015. Planta as próximas brigas.','e'],['Agents of S.H.I.E.L.D. T2, episódios 20 a 22','Série, 2015. Final de temporada.','s'],['Homem-Formiga','Filme, 2015. Um assalto divertido.',''],['Demolidor, T1 e T2','Série, 2015 e 2016. A base das séries urbanas.','a'],['Jessica Jones, T1','Série, 2015. Suspense com temas pesados.','a'],['Agents of S.H.I.E.L.D. T3, episódios 1 a 19','Série, 2015 e 2016. A história fica mais fantástica.','s'],['Capitão América: Guerra Civil','Filme, 2016. Os heróis se dividem.','e'],['Agents of S.H.I.E.L.D. T3, episódios 20 a 22','Série, 2016. Final de temporada.','s']]],
 ['3. A grande batalha','O fim da primeira saga. Guerra Infinita e Ultimato pedem sessão dupla.',
- S(280,r(0,0,360,280,R)+raios(180,120,'#ff5a4d')+st(180,66,'SESSÃO DUPLA!',44,Y,-4)+g(94,176,.85,nando('o'))+g(262,172,.85,zeze())+pipoca(178,206,1.15)+poltronas(246,B)+bal(180,84,['Traga lenço.'],252,140),'Nando e Zezé no cinema com um balde enorme de pipoca.'),[
+ cena[3],[
  ['Luke Cage, T1','Série, 2016. O herói do Harlem.','a'],['Doutor Estranho','Filme, 2016. A magia entra em cena.','e'],['Agents of S.H.I.E.L.D. T4','Série, 2016 e 2017, 22 episódios. Para muitos fãs, a melhor.','s'],['Homem-Aranha: De Volta ao Lar','Filme, 2017. O começo do Peter com os Vingadores.','e'],['Punho de Ferro, T1','Série, 2017. Prepara Os Defensores.','a'],['Os Defensores','Série, 2017. Os quatro heróis urbanos juntos.','a'],['O Justiceiro, T1','Série, 2017. Muito violenta.','a'],['Pantera Negra','Filme, 2018. Wakanda e seu povo.','e'],['Thor: Ragnarok','Filme, 2017. Termina na porta de Guerra Infinita.','e'],['Agents of S.H.I.E.L.D. T5','Série, 2017 e 2018, 22 episódios. O final acontece perto de Guerra Infinita.','s'],['Vingadores: Guerra Infinita','Filme, 2018. Tudo converge aqui.','e'],['Homem-Formiga e a Vespa','Filme, 2018. A cena pós-créditos dá spoiler do anterior.',''],['Capitã Marvel','Filme, 2019. Passa-se em 1995, mas funciona melhor aqui.',''],['Vingadores: Ultimato','Filme, 2019. O encerramento da saga.','re'],['Agents of S.H.I.E.L.D. T6 e T7','Série, 2019 e 2020, 26 episódios. A despedida da equipe.','s'],['Temporadas finais das séries urbanas','Jessica Jones T2 e T3, Luke Cage T2, Punho de Ferro T2, Demolidor T3 e O Justiceiro T2.','a']]],
 ['4. Abrem-se os mundos','Multiverso quer dizer vários mundos parecidos, com versões diferentes das mesmas pessoas.',
- S(290,r(0,0,360,290,'#2b1a5e')+rep(30,i=>c((i*83)%360,(i*47)%200,1.5,W))+[['#1f9e8f','s','#f7a8c4'],['#e5383b','o','#8fd3ff'],['#ff9f1c','f','#b8f0a0']].map((a,i)=>p(`M${14+i*114} 270V130Q${14+i*114} 78 ${66+i*114} 78T${118+i*114} 130V270Z`,a[2],4)+g(66+i*114,178,.62,nando(a[1],a[0]))).join('')+r(0,268,360,22,Y,3)+bal(180,12,['Cada porta, um mundo.','Em cada mundo, outro eu!'],180,130),'Três portas coloridas, cada uma com uma versão diferente de Nando.'),[
+ cena[4],[
  ['Loki, T1','Série, 2021. Explica as linhas do tempo.','re'],['WandaVision','Série, 2021. Luto e mistério em forma de seriado antigo.','e'],['Viúva Negra','Filme, 2021. Passa-se em 2016, mas a cena final dá spoiler.',''],['Falcão e o Soldado Invernal','Série, 2021. Prepara o novo Capitão América.',''],['Shang-Chi e a Lenda dos Dez Anéis','Filme, 2021. Ótimo mesmo sozinho.',''],['Homem-Aranha: Longe de Casa','Filme, 2019. Emenda direto no próximo.','e'],['Eternos','Filme, 2021. O final volta em Capitão América 4.',''],['Homem-Aranha: Sem Volta para Casa','Filme, 2021. O multiverso se abre.','e'],['What If...?','Série animada, 2021 a 2024. E se tudo fosse diferente?',''],['Doutor Estranho no Multiverso da Loucura','Filme, 2022. Veja WandaVision antes.','e'],['Gavião Arqueiro','Série, 2021. Boa para dezembro.',''],['Cavaleiro da Lua','Série, 2022. Quase não depende do resto.',''],['Pantera Negra: Wakanda para Sempre','Filme, 2022. Apresenta Namor.',''],['Mulher-Hulk: Defensora de Heróis','Série, 2022. Comédia de tribunal.',''],['Ms. Marvel','Série, 2022. Leva a As Marvels.',''],['Thor: Amor e Trovão','Filme, 2022. Uma aventura com humor.',''],['Lobisomem na Noite','Especial, 2022. Terror à moda antiga.',''],['Guardiões da Galáxia: Especial de Festas','Especial, 2022. Curtinho e natalino.',''],['Homem-Formiga e a Vespa: Quantumania','Filme, 2023. Mais regras do multiverso.','']]],
 ['5. Rumo ao Doutor Destino','A reta final. Depois daqui, só o cinema.',
- S(290,r(0,0,360,290,'#0f5c4c')+raios(180,60,'#167a64')+dots(0,0,360,160,K,.35)+p('M196 0L150 74H184L160 140L238 54H202L232 0Z',Y)+pred(214,'#0b3b38','#9ff0c8')+r(0,212,360,78,'#5b2a86',3)+g(92,206,.82,nando('o'))+g(268,202,.82,zeze())+bal(84,18,['É agora?'],92,144)+bal(276,18,['É agora! Pegue','o casaco.'],268,130),'Raio verde e amarelo sobre a cidade; Nando e Zezé saem para o cinema.'),[
+ cena[5],[
  ['Guardiões da Galáxia Vol. 3','Filme, 2023. Despedida da equipe.',''],['Invasão Secreta','Série, 2023. Espionagem.',''],['As Marvels','Filme, 2023. Fique para a cena extra.',''],['Loki, T2','Série, 2023. Peça central desta saga.','re'],['Eco','Série, 2024. Ligada a Gavião Arqueiro e Demolidor.','a'],['Agatha Desde Sempre','Série, 2024. Continua WandaVision.',''],['Deadpool & Wolverine','Filme, 2024. Liga os X-Men antigos a esta história.','rea'],['Coração de Ferro','Série, 2025. Continua Wakanda para Sempre.',''],['Demolidor: Renascido, T1 e T2','Série, 2025 e 2026. Retoma as séries urbanas.','a'],['O Justiceiro: Uma Última Morte','Especial, 2026. Vem depois de Demolidor: Renascido.','a'],['Magnum','Série, 2026. Bastidores de Hollywood.',''],['Capitão América: Admirável Mundo Novo','Filme, 2025. O novo Capitão assume.','re'],['Thunderbolts*','Filme, 2025. Forma uma equipe importante.','re'],['Quarteto Fantástico: Primeiros Passos','Filme, 2025. Apresenta a família em outro mundo.','re'],['Homem-Aranha: Um Novo Dia','Filme, 2026. Continua Sem Volta para Casa.',''],['VisionQuest','Série, 2026. Continua a história do Visão.',''],['Vingadores: Doutor Destino','Filme, 2026. Nos cinemas!','re']]]];
+const F=[['Aurora Vidal, a Vigia da Alvorada.','Guarda a primeira luz de cada dia em frascos.'],['A Arquivista.','Risca um nome, e a pessoa some da história.'],['Dom Reverso.','Troca de lugar com o reflexo das vítimas.'],['Inácio Brasa, o Ferreiro do Eclipse.','Forja ferramentas com rochas caídas do céu.'],['Lia Umbral, a Andarilha das Portas.','Entra por qualquer porta e nunca volta pela mesma.'],['O Colecionador de Marés.','Prende oceanos em aquários e deixa mundos secos.']];
 const T={r:['Rápida','Quero ir logo ao cinema','O mínimo para entender Doutor Destino: cerca de 21 horas antes do cinema. Contém spoilers de tudo que veio antes.'],e:['Essencial','A história principal','21 filmes e 3 temporadas de série, mais Doutor Destino no cinema. É a melhor rota para quem nunca viu nada.'],s:['Com S.H.I.E.L.D.','Essencial + a série','A rota essencial com as 7 temporadas de Agents of S.H.I.E.L.D. encaixadas nos pontos certos.'],c:['Completa','Tudo, na ordem','Todos os filmes principais, séries e especiais desta linha do tempo.']};
 let rota='s',v={};try{v=JSON.parse(localStorage.guia||'{}');rota=T[localStorage.rota]?localStorage.rota:'s'}catch(e){}
 const save=()=>{try{localStorage.guia=JSON.stringify(v);localStorage.rota=rota}catch(e){}};
 const ok=t=>rota=='c'||t.includes(rota)||(rota=='s'&&t.includes('e'));
 $('rotas').innerHTML=Object.entries(T).map(([k,t])=>`<button id="r-${k}" data-k="${k}"><b>${t[0]}</b>${t[1]}</button>`).join('');
-$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><ol>${L.map(([n,x,m],j)=>`<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`).join('')}</ol></section>`).join('');
+$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><p class="fig"><b>${F[i][0]}</b> ${F[i][1]}</p><ol>${L.map(([n,x,m],j)=>`<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`).join('')}</ol></section>`).join('');
 const li=[...document.querySelectorAll('#caps li')];
 const pinta=()=>{let a=0,b=0;for(const e of li){const s=ok(e.dataset.m),x=e.querySelector('input');e.hidden=!s;x.checked=!!v[x.id];if(s){a++;b+=x.checked}}
  document.querySelectorAll('#caps section').forEach(s=>s.hidden=!s.querySelector('li:not([hidden])'));
