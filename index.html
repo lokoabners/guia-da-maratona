@@ -26,11 +26,18 @@ button[aria-pressed=true]{background:var(--w);color:var(--k);border-color:var(--
 .fig{margin:0 -14px;padding:10px 14px 14px;background:var(--k);font-size:15px;color:#c9c4b8}.fig b{color:var(--w)}
 ol{list-style:none;margin:0 -14px;padding:0;background:var(--c)}
 li+li{border-top:1px solid var(--l)}
-label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:12px 14px;cursor:pointer}
+li:not([hidden]){display:grid;grid-template-columns:52px minmax(0,1fr)}
+label{display:block;padding:12px 0 12px 14px;cursor:pointer}
+summary{display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:10px;align-items:center;list-style:none;padding:12px 14px 12px 0;cursor:pointer;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;border:solid var(--w);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);justify-self:center;margin-top:-4px}
+details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+details p{margin:0 14px 12px 0}
+#todos{width:100%;margin-top:12px;text-align:center;font-weight:700}
 input{width:24px;height:24px;margin:1px 0 0;accent-color:var(--r)}
 li b{font-size:17px;line-height:1.3;display:block}
 li small{font-size:15px;line-height:1.4;display:block;color:#c9c4b8}
-.h,.k{display:block;margin-top:6px;line-height:1.45}.k{font-size:15px;color:#ffc9a3}li.s .k{color:#a9d0ff}
+.h,.k{line-height:1.45}.k{font-size:15px;color:#ffc9a3}li.s .k{color:#a9d0ff}
 li.e{background:#46170f}li.s{background:#142f57}
 li:has(:checked) b{text-decoration:line-through;opacity:.65}
 em{font-style:normal;font-weight:700;border:1px solid var(--w);padding:0 7px;font-size:13px;display:inline-block;margin-top:5px}
@@ -42,8 +49,9 @@ em{font-style:normal;font-weight:700;border:1px solid var(--w);padding:0 7px;fon
 <section style="margin-top:14px"><h2>Escolha a sua rota</h2><div id="rotas"></div>
 <p id="desc" class="box" aria-live="polite"></p>
 <p class="key"><span style="background:#46170f">Essencial</span><span style="background:#142f57">Agents of S.H.I.E.L.D.</span><span style="background:#1b1b24">Para completar</span></p></section>
-<section><h2>Por que nesta ordem</h2><p>Alguns filmes entregam o final de outros. A ordem segue a história, mas adia os títulos que dão spoiler. Cada fase tem um emblema: siga os seis até o cinema. Os resumos contam só o ponto de partida, mas podem citar o que veio antes: leia na ordem. Na capa está o Coro: milhares de rádios antigos que aprenderam a pensar juntos.</p><div class="art" id="emb"></div></section>
+<section><h2>Por que nesta ordem</h2><p>Alguns filmes entregam o final de outros. A ordem segue a história, mas adia os títulos que dão spoiler. Cada fase tem um emblema: siga os seis até o cinema. Toque em um título para ler o resumo, e no quadradinho para marcar que já viu. Os resumos contam só o ponto de partida, mas podem citar o que veio antes: leia na ordem. Na capa está o Coro: milhares de rádios antigos que aprenderam a pensar juntos.</p><div class="art" id="emb"></div></section>
 <div id="prog"><span id="pt"></span><i><i id="pb"></i></i></div>
+<button id="todos" type="button">Abrir todos os resumos</button>
 <div id="caps"></div>
 <section><h2>Quando assistir</h2><div class="art" id="quando"></div>
 <div class="plano">
@@ -226,12 +234,13 @@ let rota='s',v={};try{v=JSON.parse(localStorage.guia||'{}');rota=T[localStorage.
 const save=()=>{try{localStorage.guia=JSON.stringify(v);localStorage.rota=rota}catch(e){}};
 const ok=t=>rota=='c'||t.includes(rota)||(rota=='s'&&t.includes('e'));
 $('rotas').innerHTML=Object.entries(T).map(([k,t])=>`<button id="r-${k}" data-k="${k}"><b>${t[0]}</b>${t[1]}</button>`).join('');
-let q=0;$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><p class="fig"><b>${F[i][0]}</b> ${F[i][1]}</p><ol>${L.map(([n,x,m],j)=>{const [h,k]=H[q++];return `<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}"><span><b>${n}</b><small>${x}</small><span class="h">${h}</span><span class="k"><strong>Conecta com:</strong> ${k}</span>${m.includes('a')?'<em>Para adultos</em>':''}</span></label></li>`}).join('')}</ol></section>`).join('');
+let q=0;$('caps').innerHTML=C.map(([t,d,a,L],i)=>`<section><h2>${t}</h2><p>${d}</p><div class="art">${a}</div><p class="fig"><b>${F[i][0]}</b> ${F[i][1]}</p><ol>${L.map(([n,x,m],j)=>{const [h,k]=H[q++];return `<li data-m="${m}" class="${m.includes('e')?'e':m.includes('s')?'s':''}"><label><input type="checkbox" id="v${i}-${j}" aria-label="Já vi: ${n}"></label><details><summary><span><b>${n}</b><small>${x}</small>${m.includes('a')?'<em>Para adultos</em>':''}</span></summary><p class="h">${h}</p><p class="k"><strong>Conecta com:</strong> ${k}</p></details></li>`}).join('')}</ol></section>`).join('');
 const li=[...document.querySelectorAll('#caps li')];
 const pinta=()=>{let a=0,b=0;for(const e of li){const s=ok(e.dataset.m),x=e.querySelector('input');e.hidden=!s;x.checked=!!v[x.id];if(s){a++;b+=x.checked}}
  document.querySelectorAll('#caps section').forEach(s=>s.hidden=!s.querySelector('li:not([hidden])'));
  document.querySelectorAll('#rotas button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==rota));$('desc').textContent=T[rota][2];$('pt').textContent=`Rota ${T[rota][0]}: ${b} de ${a} vistos`;$('pb').style.width=100*b/a+'%'};
 $('rotas').onclick=e=>{const b=e.target.closest('button');if(b){rota=b.dataset.k;save();pinta()}};
+let ab=false;$('todos').onclick=()=>{ab=!ab;document.querySelectorAll('#caps details').forEach(d=>d.open=ab);$('todos').textContent=ab?'Fechar todos os resumos':'Abrir todos os resumos'};
 $('caps').onchange=e=>{v[e.target.id]=e.target.checked;save();pinta()};pinta();
 }</script><script data-goatcounter="https://guia-maratona.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
